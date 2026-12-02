@@ -4,17 +4,17 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1.0">
 <title>Estimation de revenus locatifs — OPTIMI Group</title>
-<meta name="description" content="Estimez en 30 secondes le revenu potentiel de votre bien en location courte durée avec la stratégie hybride OPTIMI (Airbnb + bail mobilité). Gratuit." />
+<meta name="description" content="Estimez gratuitement le revenu potentiel de votre bien en location courte durée avec la stratégie hybride OPTIMI (Airbnb + bail mobilité). Résultat immédiat en ligne + audit complet personnalisé sous 72 h." />
 <link rel="canonical" href="https://optimi-groupe.com/estimation-revenus" />
 <link rel="icon" type="image/svg+xml" href="favicon.svg"/>
 
 <meta property="og:title" content="Estimation de revenus locatifs — OPTIMI" />
-<meta property="og:description" content="Le revenu potentiel de votre bien en LCD, estimé en 30 secondes. Stratégie hybride Airbnb + bail mobilité." />
+<meta property="og:description" content="Le revenu potentiel de votre bien en LCD. Résultat immédiat en ligne + audit complet personnalisé sous 72 h. Stratégie hybride Airbnb + bail mobilité." />
 <meta property="og:image" content="https://optimi-groupe.com/og-image.jpg" />
 <meta property="og:url" content="https://optimi-groupe.com/estimation-revenus.html" />
 <meta name="twitter:card" content="summary_large_image" />
 <meta name="twitter:title" content="Estimation de revenus locatifs — OPTIMI" />
-<meta name="twitter:description" content="Le revenu potentiel de votre bien en LCD, estimé en 30 secondes. Airbnb + bail mobilité." />
+<meta name="twitter:description" content="Le revenu potentiel de votre bien en LCD. Résultat immédiat en ligne + audit complet personnalisé sous 72 h. Airbnb + bail mobilité." />
 <meta name="twitter:image" content="https://optimi-groupe.com/og-image.jpg" />
 
 <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -113,8 +113,8 @@ footer a:hover { color:var(--gold); }
 {"@context":"https://schema.org","@type":"FAQPage","mainEntity":[
 {"@type":"Question","name":"Combien rapporte un bien en location courte durée à Paris ?","acceptedAnswer":{"@type":"Answer","text":"Cela dépend de la surface, du standing, de l'emplacement et de la saison. Il n'existe pas de chiffre générique : l'outil donne une estimation indicative, non contractuelle, qu'un audit personnalisé affine. Exemple réel : un appartement géré par OPTIMI près des Invalides est passé de 35 414 € à 50 946 € de revenus nets en 12 mois (+44 %)."}},
 {"@type":"Question","name":"Qu'est-ce que la stratégie hybride Airbnb + bail mobilité ?","acceptedAnswer":{"@type":"Answer","text":"À Paris, depuis le 1er janvier 2025, une résidence principale ne peut être louée en Airbnb que 90 nuits par an (plafond national de 120 jours, que les communes peuvent abaisser à 90). La stratégie hybride OPTIMI combine ces 90 nuits Airbnb à forte valeur avec un bail mobilité (location meublée de 1 à 10 mois) sur le reste de l'année, pour maximiser le revenu tout en restant conforme à la réglementation."}},
-{"@type":"Question","name":"Comment est calculée l'estimation de revenus ?","acceptedAnswer":{"@type":"Answer","text":"L'estimation croise des données de marché (Inside Airbnb, PriceLabs) — prix moyen par nuit et taux d'occupation de la zone — avec les caractéristiques du bien (surface, chambres, standing), puis applique le modèle hybride OPTIMI, commission incluse. C'est une estimation indicative qu'un audit personnalisé affine."}},
-{"@type":"Question","name":"L'estimation de revenus OPTIMI est-elle gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui, totalement gratuite et sans engagement. Vous recevez votre estimation détaillée par email et un conseiller OPTIMI peut vous rappeler pour l'affiner si vous le souhaitez."}}
+{"@type":"Question","name":"Comment est calculée l'estimation de revenus ?","acceptedAnswer":{"@type":"Answer","text":"L'estimation croise des données de marché (Inside Airbnb, PriceLabs) — prix moyen par nuit et taux d'occupation de la zone — avec les caractéristiques du bien (surface, chambres, standing), puis applique le modèle hybride OPTIMI, commission courte durée incluse (bail mobilité : commission sur demande, non déduite). C'est une estimation indicative qu'un audit personnalisé affine."}},
+{"@type":"Question","name":"L'estimation de revenus OPTIMI est-elle gratuite ?","acceptedAnswer":{"@type":"Answer","text":"Oui, totalement gratuite et sans engagement. Résultat immédiat en ligne + audit complet personnalisé sous 72 h ; un conseiller OPTIMI peut ensuite vous rappeler pour l'affiner si vous le souhaitez."}}
 ]}
 </script>
 
@@ -138,7 +138,7 @@ footer a:hover { color:var(--gold); }
 
 <section class="hero">
   <div class="container">
-    <span class="hero-eyebrow">Estimation gratuite · 30 secondes</span>
+    <span class="hero-eyebrow">Estimation gratuite · Résultat immédiat en ligne + audit complet personnalisé sous 72 h</span>
     <h1>Combien votre bien peut-il rapporter en location courte durée ?</h1>
     <p class="sub">Entrez l'adresse et quelques infos : on estime votre revenu potentiel avec la stratégie hybride OPTIMI — Airbnb (90 j) + bail mobilité — utilisée par OPTIMI à Paris. Estimation indicative, non contractuelle.</p>
   </div>
@@ -188,10 +188,10 @@ footer a:hover { color:var(--gold); }
 <section class="result" id="result">
   <div class="container">
     <div class="res-hero">
-      <div class="label">Revenu net estimé (après commission OPTIMI)</div>
+      <div class="label">Revenu estimé (après commission OPTIMI sur la courte durée)</div>
       <div class="big" id="r-annual">—</div>
       <div class="peryear">par an · stratégie hybride Airbnb + bail mobilité</div>
-      <div class="peryear">Exemple indicatif, non contractuel</div>
+      <div class="peryear">Bail mobilité : commission sur demande · Exemple indicatif, non contractuel</div>
       <div class="addr" id="r-addr"></div>
     </div>
 
@@ -203,8 +203,8 @@ footer a:hover { color:var(--gold); }
     <div class="block">
       <h3>Décomposition annuelle</h3>
       <div class="line"><span class="lab" id="l-airbnb-lab">Airbnb — 90 nuits</span><span class="num" id="r-airbnb">—</span></div>
-      <div class="line"><span class="lab" id="l-bm-lab">Bail mobilité</span><span class="num" id="r-bm">—</span></div>
-      <div class="line total"><span class="lab">Total net / an</span><span class="num" id="r-total">—</span></div>
+      <div class="line"><span class="lab" id="l-bm-lab">Bail mobilité (commission sur demande)</span><span class="num" id="r-bm">—</span></div>
+      <div class="line total"><span class="lab">Total estimé / an</span><span class="num" id="r-total">—</span></div>
     </div>
 
     <div class="block">
@@ -221,11 +221,11 @@ footer a:hover { color:var(--gold); }
     </div>
 
     <div class="disclaimer">
-      Exemple indicatif, non contractuel, basé sur les données de marché (Inside Airbnb, PriceLabs) et le modèle hybride OPTIMI (Airbnb 90 nuits à Paris, 120 nuits au plus ailleurs + bail mobilité ; hypothèse de commission : 20 % en moyenne selon le bien sur la courte durée, 10 % sur le bail mobilité). Les chiffres réels dépendent de l'état du bien, de l'ameublement, des photos et de la saisonnalité précise. Un audit personnalisé affine cette estimation.
+      Exemple indicatif, non contractuel, basé sur les données de marché (Inside Airbnb, PriceLabs) et le modèle hybride OPTIMI (Airbnb 90 nuits à Paris, 120 nuits au plus ailleurs + bail mobilité ; hypothèse de commission : 20 % en moyenne selon le bien sur la courte durée ; bail mobilité : commission sur demande, non déduite de cette estimation). Les chiffres réels dépendent de l'état du bien, de l'ameublement, des photos et de la saisonnalité précise. Un audit personnalisé affine cette estimation.
     </div>
 
     <div class="res-cta">
-      <p>Votre estimation détaillée vous est envoyée par email. Pour l'affiner, un conseiller OPTIMI peut vous rappeler.</p>
+      <p>Résultat immédiat en ligne + audit complet personnalisé sous 72 h, envoyé par email. Pour l'affiner, un conseiller OPTIMI peut vous rappeler.</p>
       <a href="contact" class="btn-primary">Être rappelé pour affiner mon estimation</a>
     </div>
   </div>
@@ -237,8 +237,8 @@ footer a:hover { color:var(--gold); }
       <h2 style="font-family:'Inter',sans-serif;font-size:1.5rem;text-align:center;margin-bottom:24px;">Questions fréquentes</h2>
       <div class="block"><h3>Combien rapporte un bien en location courte durée à Paris&nbsp;?</h3><p style="color:var(--muted);font-size:.94rem;">Cela dépend de la surface, du standing, de l'emplacement et de la saison. Il n'existe pas de chiffre générique : l'outil ci-dessus donne une estimation indicative, non contractuelle, à partir de l'adresse, qu'un audit personnalisé affine. Exemple réel : un appartement géré par OPTIMI près des Invalides est passé de 35&nbsp;414&nbsp;€ à 50&nbsp;946&nbsp;€ de revenus nets en 12 mois (+44&nbsp;%).</p></div>
       <div class="block"><h3>Qu'est-ce que la stratégie hybride Airbnb + bail mobilité&nbsp;?</h3><p style="color:var(--muted);font-size:.94rem;">À Paris, depuis le 1er janvier 2025, une résidence principale ne peut être louée en Airbnb que 90 nuits par an (plafond national de 120 jours, que les communes peuvent abaisser à 90 ; à vérifier commune par commune). La stratégie hybride OPTIMI combine ces 90 nuits Airbnb (à forte valeur) avec un bail mobilité (location meublée de 1 à 10 mois) sur le reste de l'année, pour maximiser le revenu tout en restant conforme à la réglementation.</p></div>
-      <div class="block"><h3>Comment est calculée l'estimation&nbsp;?</h3><p style="color:var(--muted);font-size:.94rem;">L'estimation croise des données de marché (Inside Airbnb, PriceLabs) — prix moyen par nuit et taux d'occupation de votre zone — avec les caractéristiques de votre bien (surface, chambres, standing), puis applique le modèle hybride OPTIMI, commission incluse. C'est une estimation indicative qu'un audit personnalisé affine.</p></div>
-      <div class="block"><h3>L'estimation est-elle gratuite&nbsp;?</h3><p style="color:var(--muted);font-size:.94rem;">Oui, totalement gratuite et sans engagement. Vous recevez votre estimation détaillée par email et un conseiller OPTIMI peut vous rappeler pour l'affiner si vous le souhaitez.</p></div>
+      <div class="block"><h3>Comment est calculée l'estimation&nbsp;?</h3><p style="color:var(--muted);font-size:.94rem;">L'estimation croise des données de marché (Inside Airbnb, PriceLabs) — prix moyen par nuit et taux d'occupation de votre zone — avec les caractéristiques de votre bien (surface, chambres, standing), puis applique le modèle hybride OPTIMI, commission courte durée incluse (bail mobilité : commission sur demande, non déduite). C'est une estimation indicative qu'un audit personnalisé affine.</p></div>
+      <div class="block"><h3>L'estimation est-elle gratuite&nbsp;?</h3><p style="color:var(--muted);font-size:.94rem;">Oui, totalement gratuite et sans engagement. Résultat immédiat en ligne + audit complet personnalisé sous 72 h ; un conseiller OPTIMI peut ensuite vous rappeler pour l'affiner si vous le souhaitez.</p></div>
       <p style="text-align:center;margin-top:20px;"><a href="conciergerie-airbnb-paris" style="color:var(--gold);font-weight:600;text-decoration:none;">Découvrir la conciergerie OPTIMI &rarr;</a></p>
     </div>
   </div>
@@ -273,7 +273,7 @@ footer a:hover { color:var(--gold); }
   };
   var BEDROOM_F  = { '0':0.72, '1':1.0, '2':1.7, '3':2.4, '4':3.0 };
   var STANDING_F = { 'standard':1.0, 'bon':1.28, 'premium':1.9 };
-  var COMM_AIRBNB = 0.20, COMM_BM = 0.10, BM_MAX_MONTHS = 10;
+  var COMM_AIRBNB = 0.20, BM_MAX_MONTHS = 10; // bail mobilité : commission sur demande (non déduite)
 
   function zoneFromContext(postcode, city){
     var pc = (postcode||'').toString();
@@ -315,7 +315,7 @@ footer a:hover { color:var(--gold); }
     var bmMonths = Math.min(BM_MAX_MONTHS, Math.round((365 - airbnbNights)/30.4));
     var bmRent = (p.surface||45) * z.bmRentM2;
     var bmGross = bmRent * bmMonths;
-    var bmNet = bmGross * (1 - COMM_BM);
+    var bmNet = bmGross; // bail mobilité : commission sur demande, non déduite
 
     var annualNet = airbnbNet + bmNet;
     var classicAnnual = (p.surface||45) * z.classicM2 * 12;
@@ -391,7 +391,7 @@ footer a:hover { color:var(--gold); }
     document.getElementById('r-hybrid').textContent = eur(res.annualNet);
     document.getElementById('r-multiple').textContent = '×'+res.multiple.toFixed(1)+' vs classique';
     document.getElementById('l-airbnb-lab').textContent = 'Airbnb — '+res.airbnbNights+' nuits';
-    document.getElementById('l-bm-lab').textContent = 'Bail mobilité — '+res.bmMonths+' mois';
+    document.getElementById('l-bm-lab').textContent = 'Bail mobilité — '+res.bmMonths+' mois (commission sur demande)';
     document.getElementById('r-airbnb').textContent = eur(res.airbnbNet);
     document.getElementById('r-bm').textContent = eur(res.bmNet);
     document.getElementById('r-total').textContent = eur(res.annualNet);

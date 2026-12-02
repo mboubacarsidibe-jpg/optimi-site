@@ -615,7 +615,7 @@ page("La commission et ce qu'elle couvre", S3, f"""
      "Reporting mensuel bien par bien"])}
 <h3>Les questions à poser à toute conciergerie</h3>
 {ul(["Sur quelle base la commission est-elle calculée (avant ou après frais de plateforme, ménage inclus ou non) ?", "Quels frais sont facturés en plus (ménage, linge, consommables, petites réparations) ?", "Quelle est la durée d'engagement et le préavis de résiliation ?", "Quel reporting recevez-vous, et à quelle fréquence ?"])}
-<p>Vous préférez gérer vous-même ? La Méthode Rentabilité 360 vous accompagne en 4 séances pour remettre votre location sur de bons rails (2{NB}499{NB}€ les 4 séances).</p>
+<p>Vous préférez gérer vous-même ? La Méthode Rentabilité 360 vous accompagne en 4 séances pour remettre votre location sur de bons rails (2{NB}499{NB}€, ou en 4 fois : 4{NB}×{NB}625{NB}€).</p>
 {optimi("<p>Mise en ligne rapide, en quelques jours après votre signature ; rapport de performance mensuel ; virement propriétaire automatique ; résiliation possible à tout moment avec un préavis de 30 jours. Les revenus dépendent du bien, du marché et de la saison : nous ne les promettons pas, nous les suivons avec vous chaque mois.</p>", "Nos engagements de service")}
 """)
 
@@ -690,10 +690,10 @@ page("OPTIMI en bref", S4, f"""
 <div class="proof">
  <div class="pf"><div class="pf-n">40+</div><div class="pf-l">logements gérés à Paris et en Île-de-France</div></div>
  <div class="pf"><div class="pf-n">200+</div><div class="pf-l">hôtes accompagnés en location courte durée</div></div>
- <div class="pf"><div class="pf-n">+44{NB}%</div><div class="pf-l">de revenus nets en 12 mois · étude de cas</div></div>
- <div class="pf"><div class="pf-n">+37{NB}%</div><div class="pf-l">de revenus nets en 11 mois · étude de cas</div></div>
+ <div class="pf"><div class="pf-n">+44{NB}%</div><div class="pf-l">de revenus nets en 12 mois · étude de cas conciergerie</div></div>
+ <div class="pf"><div class="pf-n">+37{NB}%</div><div class="pf-l">de revenus nets en 11 mois · étude de cas conciergerie</div></div>
 </div>
-<h3>Deux études de cas réelles</h3>
+<h3>Deux études de cas réelles de la conciergerie</h3>
 <div class="cols2">
  <div class="case"><h3>Appartement près des Invalides</h3><p>+44{NB}% de revenus nets sur 12 mois, de 35{NB}414{NB}€ à 50{NB}946{NB}€, dont 90{NB}% grâce aux nuits louées en plus.</p></div>
  <div class="case"><h3>Deux appartements près du Trocadéro</h3><p>+37{NB}% de revenus nets sur 11 mois.</p></div>
@@ -702,7 +702,7 @@ page("OPTIMI en bref", S4, f"""
 <h3>Nos offres</h3>
 {table(["Offre", "Pour qui", "Tarif"], [
  ["Conciergerie", "Vous déléguez toute la gestion de votre logement à Paris et en Île-de-France", f"20{NB}% en moyenne, selon le bien"],
- ["Méthode Rentabilité 360", "Vous gérez vous-même et voulez remettre votre location sur de bons rails, en 4 séances", f"2{NB}499{NB}€ les 4 séances"],
+ ["Méthode Rentabilité 360", "Vous gérez vous-même et voulez remettre votre location sur de bons rails, en 4 séances", f"2{NB}499{NB}€ ou en 4 fois : 4{NB}×{NB}625{NB}€"],
 ])}
 <h3>Nos engagements de service</h3>
 {ul(["Mise en ligne rapide, en quelques jours après votre signature, shooting photo inclus", "Réponse aux voyageurs sous 1 heure en période d'activité, 24 h/24 pendant les séjours", "Rapport de performance mensuel envoyé avant le 5 de chaque mois", "Virement propriétaire automatique", "Résiliation possible à tout moment avec un préavis de 30 jours"])}
@@ -714,7 +714,7 @@ page("Passez à l'action", S4, f"""
 <div class="cta">
  <div class="cta-k">Estimation gratuite</div>
  <h2 class="cta-h">Que peut rapporter votre logement, dans le cadre légal qui s'applique à lui ?</h2>
- <p>Demandez une estimation ou un audit gratuit de votre bien. Sans engagement et sans frais.</p>
+ <p>Demandez une estimation ou un audit gratuit de votre bien : résultat immédiat en ligne + audit complet personnalisé sous 72{NB}h. Sans engagement et sans frais.</p>
 </div>
 <div class="cols2">
  <div><h3>Ce que comprend l'audit gratuit</h3>{ul(["Une estimation des revenus possibles selon le mode de location adapté à votre bien", "Une lecture de votre annonce actuelle, si elle existe", "Un point réglementaire : statut du logement, enregistrement, copropriété", "Des recommandations concrètes pour améliorer vos revenus", "Des premières pistes fiscales, à valider avec votre expert-comptable"])}</div>

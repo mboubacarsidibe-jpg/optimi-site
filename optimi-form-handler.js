@@ -29,7 +29,7 @@
     'audit-loom':      ['audit-loom-requested'],
     'discovery-call':  ['form-discovery-call'],
     'audit-rentabilite':      ['audit-rentabilite-requested'], // outbound coaching
-    'masterclass-rentabilite':['masterclass-aout-2026'],       // masterclass août
+    'masterclass-rentabilite':['masterclass-liste-attente'],
     'estimation-revenus':     ['estimation-revenus-requested'] // outil estimation conciergerie
   };
 
@@ -126,6 +126,7 @@
     'discovery-call':   'lead_discovery_call',
     'audit-rentabilite':       'lead_audit_rentabilite',
     'masterclass-rentabilite': 'lead_masterclass_signup',
+    'Masterclass - liste d attente': 'lead_masterclass_signup',
     'estimation-revenus':      'lead_estimation_revenus',
     'Coaching Candidature': 'lead_coaching_apply',
     'Audit Loom Annonce':   'lead_audit_request'
