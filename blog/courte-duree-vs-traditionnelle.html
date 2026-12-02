@@ -39,21 +39,21 @@
     *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
     :root{
       --navy:#0B1828;--white:#FFFFFF;--cream:#FAFAF8;--card:#F4F1EC;
-      --gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(201,165,83,0.08);--gold-border:rgba(201,165,83,0.4);
+      --gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(176,141,76,0.08);--gold-border:rgba(176,141,76,0.4);
       --text:#1C1C2E;--text-muted:#6B6B80;--text-subtle:#9A9AAB;
       --border:#E5E0D7;--border-soft:#EFEAE0;
       --radius:16px;--radius-sm:10px;
       --shadow-soft:0 4px 20px rgba(0,0,0,0.05);--shadow-md:0 8px 32px rgba(0,0,0,0.08);
     }
     html{scroll-behavior:smooth;}
-    body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);line-height:1.7;}
-    h1,h2,h3,h4 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--navy); }
+    body{font-family:'Inter',sans-serif;color:var(--text);background:var(--carte);line-height:1.7;}
+    h1,h2,h3,h4 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--ink); }
 h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
     a{color:var(--gold-dark);text-decoration:none;}
     a:hover{text-decoration:underline;}
 
     /* NAV */
-    nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-filter:blur(14px);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid rgba(201,165,83,0.18);}
+    nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-filter:blur(14px);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid rgba(176,141,76,0.18);}
     .nav-logo{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:1.25rem;color:var(--white);letter-spacing:0.04em;font-weight:700;}
     .nav-logo span{color:var(--gold);}
     .nav-back{color:rgba(255,255,255,0.75);font-size:0.85rem;}
@@ -65,10 +65,10 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
     .art-meta{display:flex;gap:1rem;align-items:center;margin-bottom:1.5rem;flex-wrap:wrap;}
     .art-cat{display:inline-block;background:var(--gold-soft);color:var(--gold-dark);padding:0.35rem 0.9rem;border-radius:100px;font-size:0.72rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;}
     .art-date{font-size:0.85rem;color:var(--text-muted);}
-    .art-title{font-size:clamp(1.8rem,4vw,2.8rem);color:var(--navy);font-weight:800;margin-bottom:1.25rem;letter-spacing:-0.02em;line-height:1.15;}
+    .art-title{font-size:clamp(1.8rem,4vw,2.8rem);color:var(--ink);font-weight:800;margin-bottom:1.25rem;letter-spacing:-0.02em;line-height:1.15;}
     .art-excerpt{font-size:1.1rem;color:var(--text-muted);line-height:1.65;font-weight:400;}
     .art-tags{margin-top:1.5rem;display:flex;flex-wrap:wrap;gap:0.5rem;}
-    .art-tag{background:var(--white);border:1px solid var(--border);color:var(--text);font-size:0.78rem;padding:0.3rem 0.75rem;border-radius:100px;font-weight:500;}
+    .art-tag{background:var(--carte);border:1px solid var(--border);color:var(--text);font-size:0.78rem;padding:0.3rem 0.75rem;border-radius:100px;font-weight:500;}
 
     /* IMAGE */
     .art-img{max-width:1100px;margin:0 auto;padding:0 5%;}
@@ -77,23 +77,23 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
     /* CONTENT */
     .art-body{max-width:720px;margin:0 auto;padding:60px 5%;}
     .art-body p{font-size:1.05rem;color:var(--text);line-height:1.85;margin-bottom:1.5rem;}
-    .art-body h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--navy);margin-top:3.5rem;margin-bottom:1.25rem;font-weight:700;}
+    .art-body h2{font-size:clamp(1.5rem,2.6vw,2rem);color:var(--ink);margin-top:3.5rem;margin-bottom:1.25rem;font-weight:700;}
     .art-body h2:first-child{margin-top:0;}
-    .art-body h3{font-size:1.2rem;color:var(--navy);margin-top:2.25rem;margin-bottom:0.85rem;font-weight:700;font-family:'Inter',sans-serif;letter-spacing:0;}
+    .art-body h3{font-size:1.2rem;color:var(--ink);margin-top:2.25rem;margin-bottom:0.85rem;font-weight:700;font-family:'Inter',sans-serif;letter-spacing:0;}
     .art-body ul{list-style:none;padding:0;margin:0 0 1.75rem 0;}
     .art-body li{position:relative;padding-left:1.75rem;margin-bottom:0.75rem;color:var(--text);font-size:1rem;line-height:1.7;}
     .art-body li::before{content:'';position:absolute;left:0.4rem;top:0.6rem;width:6px;height:6px;background:var(--gold);border-radius:50%;}
-    .art-body strong{color:var(--navy);font-weight:700;}
+    .art-body strong{color:var(--ink);font-weight:700;}
 
     /* CTA */
     .art-cta{max-width:720px;margin:0 auto 80px;padding:0 5%;}
     .art-cta-box{background:linear-gradient(135deg,var(--cream) 0%,var(--card) 100%);border:1px solid var(--gold-border);border-radius:var(--radius);padding:3rem 2rem;text-align:center;}
-    .art-cta-box h3{font-size:clamp(1.4rem,2.5vw,1.8rem);color:var(--navy);margin-bottom:1.25rem;font-weight:700;}
+    .art-cta-box h3{font-size:clamp(1.4rem,2.5vw,1.8rem);color:var(--ink);margin-bottom:1.25rem;font-weight:700;}
     .art-cta-box p{color:var(--text-muted);margin-bottom:2rem;font-size:1rem;}
     .art-cta-buttons{display:flex;gap:1rem;justify-content:center;flex-wrap:wrap;}
-    .btn-gold{background:var(--gold);color:var(--navy);padding:0.95rem 2rem;border-radius:8px;font-weight:700;font-size:0.95rem;transition:all .2s;display:inline-block;border:none;cursor:pointer;font-family:'Inter',sans-serif;}
-    .btn-gold:hover{background:#d4b060;transform:translateY(-2px);box-shadow:0 6px 20px rgba(201,165,83,0.3);text-decoration:none;}
-    .btn-outline{border:1.5px solid var(--navy);color:var(--navy);padding:0.95rem 2rem;border-radius:8px;font-weight:600;font-size:0.95rem;transition:all .2s;display:inline-block;background:transparent;}
+    .btn-gold{background:var(--gold);color:var(--ink);padding:0.95rem 2rem;border-radius:8px;font-weight:700;font-size:0.95rem;transition:all .2s;display:inline-block;border:none;cursor:pointer;font-family:'Inter',sans-serif;}
+    .btn-gold:hover{background:#d4b060;transform:translateY(-2px);box-shadow:0 6px 20px rgba(176,141,76,0.3);text-decoration:none;}
+    .btn-outline{border:1.5px solid var(--navy);color:var(--ink);padding:0.95rem 2rem;border-radius:8px;font-weight:600;font-size:0.95rem;transition:all .2s;display:inline-block;background:transparent;}
     .btn-outline:hover{background:var(--navy);color:var(--white);text-decoration:none;}
 
     /* FOOTER */
@@ -174,6 +174,10 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
   <!-- Google Ads -->
   
 <link rel="stylesheet" href="../cookie-consent.css">
+
+  <!-- Thème OPTIMI (charte Autopilote) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/optimi-theme.css" />
 </head>
 <body>
 
@@ -207,14 +211,14 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
       <p>Face à un investissement locatif, le choix entre location courte durée et location traditionnelle est crucial. Voici une analyse comparative détaillée pour éclairer votre décision.</p>
       <p>Rentabilité comparative</p>
       <h3 class="art-h3">Location courte durée </h3>
-      <ul><li>Revenus mensuels : 2 à 3 fois supérieurs</li><li>Taux de rentabilité brut : 8-15% en moyenne</li><li>Exemple Paris 2 pièces : 3 500 - 4 500€/mois</li><li>Flexibilité tarifaire selon saison/événements</li></ul>
+      <ul><li>Revenus potentiellement plus élevés, mais variables selon l'emplacement, la saison et le nombre de nuits autorisées</li><li>Rentabilité très dépendante de la réglementation locale (90 jours par an pour une résidence principale à Paris)</li><li>Charges plus élevées (ménage, linge, plateformes, gestion)</li><li>Flexibilité tarifaire selon saison/événements</li></ul>
       <h3 class="art-h3">Location traditionnelle </h3>
-      <ul><li>Revenus mensuels : stables et prévisibles</li><li>Taux de rentabilité brut : 3-5% en moyenne</li><li>Exemple Paris 2 pièces : 1 200 - 1 500€/mois</li><li>Loyer encadré dans certaines zones</li></ul>
+      <ul><li>Revenus mensuels : stables et prévisibles</li><li>Rentabilité généralement plus faible, mais plus régulière</li><li>Moins de charges d'exploitation</li><li>Loyer encadré dans certaines zones</li></ul>
       <p>Fiscalité</p>
       <h3 class="art-h3">Location courte durée (LMNP) </h3>
-      <ul><li>Régime micro-BIC : abattement 50-71%</li><li>Régime réel : déduction charges + amortissement</li><li>Optimisation fiscale importante</li><li>TVA récupérable sous conditions</li></ul>
+      <ul><li>Régime micro-BIC des meublés de tourisme (depuis les revenus 2025) : abattement de 30 % jusqu'à 15 000 € de recettes (non classé), 50 % jusqu'à 77 700 € (classé) pour les revenus 2025, 83 600 € à partir des revenus 2026</li><li>Régime réel : déduction charges + amortissement</li><li>Optimisation fiscale importante</li><li>TVA récupérable sous conditions</li></ul>
       <h3 class="art-h3">Location traditionnelle </h3>
-      <ul><li>Régime foncier ou micro-foncier</li><li>Abattement 30% en micro</li><li>Charges déductibles en régime réel</li><li>Fiscalité moins avantageuse</li></ul>
+      <ul><li>Régime foncier ou micro-foncier</li><li>Abattement 30% en micro-foncier (location vide)</li><li>En meublé : micro-BIC à 50 %, dans la limite de 77 700 € de recettes pour les revenus 2025, 83 600 € à partir des revenus 2026</li><li>Charges déductibles en régime réel</li><li>Fiscalité moins avantageuse</li></ul>
       <p>Gestion quotidienne</p>
       <h3 class="art-h3">Location courte durée </h3>
       <ul><li>Gestion intensive (communication, ménage, maintenance)</li><li>Temps requis : 5-15h/semaine selon organisation</li><li>Possibilité de déléguer à un gestionnaire</li><li>Flexibilité pour usage personnel</li></ul>
@@ -227,14 +231,14 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
       <ul><li>Ameublement basique : 3 000 - 6 000€</li><li>Standards moins élevés</li><li>Investissement moindre</li></ul>
       <p>Risques et contraintes</p>
       <h3 class="art-h3">Location courte durée </h3>
-      <ul><li>Réglementation stricte (autorisation, compensation)</li><li>Limite 120 jours/an résidence principale (90 à Paris depuis 2025)</li><li>Occupation variable</li><li>Usure accélérée</li><li>Dépendance aux plateformes</li></ul>
+      <ul><li>Réglementation stricte (autorisation, compensation)</li><li>Résidence principale : plafond national de 120 jours par an, que les communes peuvent abaisser à 90 (c'est le cas de Paris depuis le 1er janvier 2025) ; à vérifier commune par commune</li><li>Occupation variable</li><li>Usure accélérée</li><li>Dépendance aux plateformes</li></ul>
       <h3 class="art-h3">Location traditionnelle </h3>
       <ul><li>Vacance locative potentielle</li><li>Risque d'impayés</li><li>Procédures d'expulsion longues</li><li>Dégradations</li><li>Charges non récupérables</li></ul>
       <p>Réglementation 2025</p>
       <h3 class="art-h3">Location courte durée </h3>
-      <ul><li>Déclaration en mairie obligatoire</li><li>Autorisation de changement d'usage</li><li>Compensation obligatoire (Paris, Nice...)</li><li>Respect du règlement de copropriété</li></ul>
+      <ul><li>Déclaration en mairie ; numéro d'enregistrement obligatoire dans les communes qui l'ont instauré, comme Paris (téléservice national annoncé pour le 4e trimestre 2026)</li><li>Autorisation de changement d'usage selon les communes (hors résidence principale)</li><li>Compensation exigée dans certaines communes, comme Paris</li><li>Respect du règlement de copropriété</li></ul>
       <h3 class="art-h3">Location traditionnelle </h3>
-      <ul><li>Bail type 3 ans minimum</li><li>Encadrement des loyers (zones tendues)</li><li>Diagnostic énergétique obligatoire</li><li>Interdiction location passoires thermiques (DPE F-G)</li></ul>
+      <ul><li>Bail de 3 ans (location vide) ou d'un an (location meublée)</li><li>Encadrement des loyers dans certains territoires (Paris, Plaine Commune, Est Ensemble…)</li><li>Diagnostic énergétique obligatoire</li><li>Interdiction progressive de louer les passoires thermiques (DPE G depuis 2025, F à partir de 2028)</li></ul>
       <p>Quel modèle choisir ?</p>
       <h3 class="art-h3">Choisissez la location courte durée si </h3>
       <ul><li>Vous visez une rentabilité maximale</li><li>Vous pouvez gérer/déléguer la gestion</li><li>Votre bien est bien situé (centre-ville, proximité transports)</li><li>Vous voulez de la flexibilité</li><li>Vous respectez la réglementation</li></ul>
@@ -242,41 +246,41 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
       <ul><li>Vous privilégiez la simplicité</li><li>Vous recherchez des revenus stables</li><li>Vous avez peu de temps à consacrer</li><li>Votre bien est en périphérie</li><li>Vous souhaitez minimiser les risques</li></ul>
       <p>La solution hybride</p>
       <h3 class="art-h3">De plus en plus de propriétaires optent pour une approche mixte </h3>
-      <ul><li>Location courte durée en haute saison</li><li>Bail mobilité (1-10 mois) en basse saison</li><li>Optimisation fiscale et revenus maximisés</li></ul>
+      <ul><li>Location courte durée en haute saison</li><li>Bail mobilité (1-10 mois) en basse saison</li><li>À valider selon le statut du logement : hors résidence principale, la location courte durée peut nécessiter une autorisation de changement d'usage (c'est le cas à Paris)</li></ul>
       <h2 class="art-h2">Conclusion</h2>
       <p>La location courte durée offre une rentabilité supérieure mais demande plus d'implication. La location traditionnelle privilégie la simplicité et la stabilité. OPTIMI GROUP vous accompagne dans le choix et la mise en œuvre de la stratégie optimale pour votre bien.</p>
       <h2 class="art-h2">Pour aller plus loin</h2>
-      <p>Pour pousser l'analyse sur votre cas spécifique : <a href="../calculateur-roi-coaching">calculez votre rentabilité LCD</a> sur les data réelles de 337+ biens en 12 villes. Le <a href="../guide-airbnb-paris-2026">guide Airbnb Paris 2026</a> détaille la fiscalité LMNP et la réglementation actuelle. Pour anticiper les changements à venir : <a href="reglementation-2026">la réglementation 2026 et ses impacts</a>. Et pour structurer une vraie démarche : <a href="../coaching">coaching Méthode Rentabilité 360</a>.</p>
+      <p>Pour pousser l'analyse sur votre cas spécifique : <a href="../calculateur-roi-coaching">estimez votre rentabilité en location courte durée</a> (simulation indicative). Le <a href="../guide-airbnb-paris-2026">guide Airbnb Paris 2026</a> détaille la fiscalité LMNP et la réglementation actuelle. Pour anticiper les changements à venir : <a href="reglementation-2026">la réglementation 2026 et ses impacts</a>. Et pour structurer une vraie démarche : <a href="../coaching">coaching Méthode Rentabilité 360</a>.</p>
 </article>
 
 
 <!-- Cross-link section (autogen) -->
-<section style="background:#FAFAF8;padding:60px 5%;border-top:1px solid #E5E0D7;">
+<section style="background:var(--cream);padding:60px 5%;border-top:1px solid var(--border);">
   <div style="max-width:1100px;margin:0 auto;">
-    <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:#7A6020;margin-bottom:1rem;text-align:center;">À lire aussi</p>
-    <h2 style="text-align:center;font-size:1.6rem;color:#0B1828;font-weight:700;letter-spacing:-0.01em;margin-bottom:2.5rem;">Articles connexes</h2>
+    <p style="font-size:0.75rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:1rem;text-align:center;">À lire aussi</p>
+    <h2 style="text-align:center;font-size:1.6rem;color:var(--ink);font-weight:700;letter-spacing:-0.01em;margin-bottom:2.5rem;">Articles connexes</h2>
     <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:1.5rem;">
-      <a href="bail-mobilite-paris-2026" style="background:#fff;border-radius:10px;padding:1.5rem;text-decoration:none;color:inherit;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;border:1px solid #E5E0D7;">
-        <span style="background:rgba(201,165,83,0.08);color:#7A6020;font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;align-self:flex-start;margin-bottom:0.85rem;">Réglementation</span>
-        <h3 style="font-size:1rem;color:#0B1828;font-weight:700;line-height:1.35;margin:0 0 0.6rem;">Bail mobilité Paris 2026 : l'alternative au quota 90 jours Airbnb</h3>
-        <p style="font-size:0.85rem;color:#6B6B80;line-height:1.55;margin:0 0 0.85rem;flex:1;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Décryptage complet : cadre légal, durée 1-10 mois, locataires éligibles, encadrement loyers, fiscalité LMNP, pièges. Le complément hybride p</p>
-        <span style="color:#7A6020;font-weight:700;font-size:0.85rem;">Lire l'article →</span>
+      <a href="bail-mobilite-paris-2026" style="background:var(--carte);border-radius:10px;padding:1.5rem;text-decoration:none;color:inherit;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;border:1px solid var(--border);">
+        <span style="background:rgba(176,141,76,0.08);color:var(--gold-dark);font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;align-self:flex-start;margin-bottom:0.85rem;">Réglementation</span>
+        <h3 style="font-size:1rem;color:var(--ink);font-weight:700;line-height:1.35;margin:0 0 0.6rem;">Bail mobilité Paris 2026 : l'alternative au quota 90 jours Airbnb</h3>
+        <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.55;margin:0 0 0.85rem;flex:1;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Décryptage complet : cadre légal, durée de 1 à 10 mois, locataires éligibles, encadrement des loyers, fiscalité LMNP, pièges à éviter.</p>
+        <span style="color:var(--gold-dark);font-weight:700;font-size:0.85rem;">Lire l'article →</span>
       </a>
-      <a href="maximiser-revenus-airbnb" style="background:#fff;border-radius:10px;padding:1.5rem;text-decoration:none;color:inherit;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;border:1px solid #E5E0D7;">
-        <span style="background:rgba(201,165,83,0.08);color:#7A6020;font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;align-self:flex-start;margin-bottom:0.85rem;">Optimisation</span>
-        <h3 style="font-size:1rem;color:#0B1828;font-weight:700;line-height:1.35;margin:0 0 0.6rem;">Maximiser vos revenus Airbnb : 10 stratégies éprouvées</h3>
-        <p style="font-size:0.85rem;color:#6B6B80;line-height:1.55;margin:0 0 0.85rem;flex:1;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">10 stratégies concrètes et éprouvées pour augmenter vos revenus Airbnb de 30 à 50%. Pricing dynamique, optimisation de l'annonce, expérience</p>
-        <span style="color:#7A6020;font-weight:700;font-size:0.85rem;">Lire l'article →</span>
+      <a href="maximiser-revenus-airbnb" style="background:var(--carte);border-radius:10px;padding:1.5rem;text-decoration:none;color:inherit;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;border:1px solid var(--border);">
+        <span style="background:rgba(176,141,76,0.08);color:var(--gold-dark);font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;align-self:flex-start;margin-bottom:0.85rem;">Optimisation</span>
+        <h3 style="font-size:1rem;color:var(--ink);font-weight:700;line-height:1.35;margin:0 0 0.6rem;">Maximiser vos revenus Airbnb : 10 stratégies éprouvées</h3>
+        <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.55;margin:0 0 0.85rem;flex:1;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">10 stratégies concrètes pour améliorer vos revenus Airbnb : tarification dynamique, optimisation de l'annonce, expérience voyageur.</p>
+        <span style="color:var(--gold-dark);font-weight:700;font-size:0.85rem;">Lire l'article →</span>
       </a>
-      <a href="transformation-bureaux-logements" style="background:#fff;border-radius:10px;padding:1.5rem;text-decoration:none;color:inherit;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;border:1px solid #E5E0D7;">
-        <span style="background:rgba(201,165,83,0.08);color:#7A6020;font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;align-self:flex-start;margin-bottom:0.85rem;">Investissement</span>
-        <h3 style="font-size:1rem;color:#0B1828;font-weight:700;line-height:1.35;margin:0 0 0.6rem;">Transformation des bureaux en logements : opportunités d'investissement 2026</h3>
-        <p style="font-size:0.85rem;color:#6B6B80;line-height:1.55;margin:0 0 0.85rem;flex:1;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">La conversion de bureaux en logements explose en 2026. Rentabilité exceptionnelle, aides publiques, processus complet. Découvrez cette oppor</p>
-        <span style="color:#7A6020;font-weight:700;font-size:0.85rem;">Lire l'article →</span>
+      <a href="transformation-bureaux-logements" style="background:var(--carte);border-radius:10px;padding:1.5rem;text-decoration:none;color:inherit;box-shadow:0 4px 12px rgba(0,0,0,0.04);transition:transform .3s,box-shadow .3s;display:flex;flex-direction:column;border:1px solid var(--border);">
+        <span style="background:rgba(176,141,76,0.08);color:var(--gold-dark);font-size:0.65rem;font-weight:700;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;align-self:flex-start;margin-bottom:0.85rem;">Investissement</span>
+        <h3 style="font-size:1rem;color:var(--ink);font-weight:700;line-height:1.35;margin:0 0 0.6rem;">Transformation des bureaux en logements : opportunités d'investissement 2026</h3>
+        <p style="font-size:0.85rem;color:var(--text-muted);line-height:1.55;margin:0 0 0.85rem;flex:1;display:-webkit-box;-webkit-line-clamp:2;line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;">Conversion de bureaux en logements : contexte, critères de sélection, autorisations, étapes, financement et risques.</p>
+        <span style="color:var(--gold-dark);font-weight:700;font-size:0.85rem;">Lire l'article →</span>
       </a>
     </div>
     <div style="text-align:center;margin-top:2.5rem;">
-      <a href="../blog" style="display:inline-block;color:#7A6020;font-weight:700;text-decoration:underline;text-underline-offset:3px;font-size:0.9rem;">← Voir tous les articles</a>
+      <a href="../blog" style="display:inline-block;color:var(--gold-dark);font-weight:700;text-decoration:underline;text-underline-offset:3px;font-size:0.9rem;">← Voir tous les articles</a>
     </div>
   </div>
 </section>
@@ -284,7 +288,7 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
 <section class="art-cta">
   <div class="art-cta-box">
     <h3>Prêt à optimiser vos revenus immobiliers ?</h3>
-    <p>OPTIMI gère 337+ biens en location courte durée à Paris, Île-de-France et à l'international. Estimation gratuite et sans engagement.</p>
+    <p>OPTIMI gère plus de 40 logements à Paris et en Île-de-France, et accompagne plus de 200 hôtes en location courte durée. Estimation gratuite et sans engagement.</p>
     <div class="art-cta-buttons">
       <a href="../index#estimation" class="btn-gold">Estimation gratuite et immédiate →</a>
       <a href="../index#calculateur" class="btn-outline">Simuler mes revenus</a>
@@ -293,7 +297,7 @@ h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
 </section>
 
 <footer>
-  <p>© 2026 OPTIMI GROUP - Conciergerie Airbnb Paris &amp; international</p>
+  <p>© 2026 OPTIMI GROUP · OPTIMI gère plus de 40 logements à Paris et en Île-de-France, et accompagne plus de 200 hôtes en location courte durée.</p>
   <div style="display:flex;gap:1.5rem;">
     <a href="../index">Accueil</a>
     <a href="../coaching">Coaching</a>

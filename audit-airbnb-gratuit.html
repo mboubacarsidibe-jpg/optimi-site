@@ -36,7 +36,7 @@
   --muted: #6B6B80;
 }
 * { box-sizing: border-box; margin: 0; padding: 0; }
-body { font-family: 'Inter', -apple-system, sans-serif; color: var(--navy); background: var(--white); line-height: 1.6; }
+body { font-family: 'Inter', -apple-system, sans-serif; color: var(--ink); background: var(--carte); line-height: 1.6; }
 .container { max-width: 720px; margin: 0 auto; padding: 0 24px; }
 
 /* HEADER minimal - NO navigation (cold trafic focus) */
@@ -45,7 +45,7 @@ header {
   text-align: center;
   border-bottom: 1px solid var(--border);
 }
-.logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 700; color: var(--navy); letter-spacing: 0.03em; }
+.logo { font-family: 'Playfair Display', serif; font-size: 1.6rem; font-weight: 700; color: var(--ink); letter-spacing: 0.03em; }
 .logo span { color: var(--gold-dark); }
 
 /* HERO */
@@ -68,7 +68,7 @@ header {
   font-weight: 700;
   line-height: 1.15;
   margin-bottom: 22px;
-  color: var(--navy);
+  color: var(--ink);
 }
 .hero p.sub {
   font-size: 1.08rem;
@@ -92,7 +92,7 @@ header {
   font-family: 'Playfair Display', serif;
   font-size: 1.8rem;
   font-weight: 700;
-  color: var(--navy);
+  color: var(--ink);
 }
 .hero-stat span {
   font-size: 0.78rem;
@@ -114,7 +114,7 @@ header {
   font-family: 'Playfair Display', serif;
   font-size: 1.8rem;
   margin-bottom: 14px;
-  color: var(--navy);
+  color: var(--ink);
 }
 .cta-card p {
   color: var(--muted);
@@ -166,7 +166,7 @@ header {
   width: 36px;
   height: 36px;
   background: var(--gold);
-  color: var(--navy);
+  color: var(--ink);
   border-radius: 50%;
   display: flex;
   align-items: center;
@@ -177,7 +177,7 @@ header {
 .included-item h3 {
   font-size: 1.02rem;
   margin-bottom: 6px;
-  color: var(--navy);
+  color: var(--ink);
 }
 .included-item p {
   font-size: 0.9rem;
@@ -188,7 +188,7 @@ header {
 /* FORM */
 .form-section { padding: 60px 0; background: var(--warm); }
 .form-card {
-  background: var(--white);
+  background: var(--carte);
   border-radius: 14px;
   padding: 36px 32px;
   border: 1px solid var(--border);
@@ -220,7 +220,7 @@ header {
   border-radius: 6px;
   font-size: 0.95rem;
   font-family: inherit;
-  background: var(--white);
+  background: var(--carte);
 }
 .form-input:focus { outline: 2px solid var(--gold); outline-offset: 1px; }
 .form-textarea { min-height: 90px; resize: vertical; }
@@ -266,7 +266,7 @@ footer a:hover { color: var(--gold); }
     "name": "OPTIMI Group",
     "url": "https://optimi-groupe.com"
   },
-  "areaServed": ["Paris", "Île-de-France", "Côte d'Azur", "France"],
+  "areaServed": ["Paris", "Île-de-France", "France"],
   "offers": {
     "@type": "Offer",
     "price": "0",
@@ -275,6 +275,10 @@ footer a:hover { color: var(--gold); }
   }
 }
 </script>
+
+  <!-- Thème OPTIMI (charte Autopilote) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/optimi-theme.css" />
 </head>
 <body>
 
@@ -290,16 +294,16 @@ footer a:hover { color: var(--gold); }
 
     <div class="hero-stats">
       <div class="hero-stat">
-        <strong>337+</strong>
-        <span>Biens en gestion</span>
+        <strong>40+</strong>
+        <span>Logements gérés · Paris et Île-de-France</span>
       </div>
       <div class="hero-stat">
-        <strong>12</strong>
-        <span>Villes couvertes</span>
+        <strong>200+</strong>
+        <span>Hôtes accompagnés</span>
       </div>
       <div class="hero-stat">
-        <strong>4,92★</strong>
-        <span>Note moyenne</span>
+        <strong>+44&nbsp;%</strong>
+        <span>Revenus nets · étude de cas, 12 mois</span>
       </div>
     </div>
 
@@ -330,7 +334,7 @@ footer a:hover { color: var(--gold); }
         <div class="included-num">3</div>
         <div>
           <h3>Comparaison marché local</h3>
-          <p>Votre prix vs marché de votre ville (basé sur les données PriceLabs que nous opérons sur 337+ biens) - où vous vous situez réellement.</p>
+          <p>Votre prix vs marché de votre ville (basé sur les données PriceLabs que nous utilisons pour les logements que nous gérons) - où vous vous situez réellement.</p>
         </div>
       </div>
       <div class="included-item">
@@ -371,7 +375,7 @@ footer a:hover { color: var(--gold); }
         <input type="url" name="listing_url" aria-label="URL de votre annonce Airbnb" placeholder="URL de votre annonce Airbnb *" required class="form-input full" style="margin-bottom:14px;">
         <textarea name="message" aria-label="Votre message" placeholder="Une question particulière ou un point à regarder en priorité ? (optionnel)" class="form-input form-textarea full"></textarea>
 
-        <label class="optimi-consent-row" style="display:flex;align-items:flex-start;gap:8px;font-size:.78rem;color:#6B6B80;margin:4px 0 14px;text-align:left;line-height:1.45;cursor:pointer;">
+        <label class="optimi-consent-row" style="display:flex;align-items:flex-start;gap:8px;font-size:.78rem;color:var(--text-muted);margin:4px 0 14px;text-align:left;line-height:1.45;cursor:pointer;">
           <input type="checkbox" class="optimi-consent" required style="margin-top:3px;flex-shrink:0;width:auto;">
           <span>J'accepte d'être recontacté(e) par OPTIMI au sujet de ma demande. Vos données sont traitées conformément à notre <a href="politique-de-confidentialite" style="color:inherit;text-decoration:underline;">politique de confidentialité</a>.</span>
         </label>

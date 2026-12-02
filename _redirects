@@ -21,5 +21,24 @@
 
 # Blog landing now has its own index.html — Cloudflare serves it automatically
 
+# Pages villes retirées (OPTIMI n'y est pas présent) — 301 vers la page Paris / Saly
+/guide-airbnb-paris-2026.pdf             /guide-airbnb-paris-2026      302
+/conciergerie-airbnb-nice                /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-nice.html           /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-cannes              /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-cannes.html         /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-monaco              /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-monaco.html         /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-marseille           /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-marseille.html      /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-bordeaux            /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-bordeaux.html       /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-new-york            /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-new-york.html       /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-los-angeles         /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-los-angeles.html    /conciergerie-airbnb-paris    301
+/conciergerie-airbnb-dakar               /conciergerie-airbnb-saly     301
+/conciergerie-airbnb-dakar.html          /conciergerie-airbnb-saly     301
+
 # Catch-all 404
 /*               /404.html            404

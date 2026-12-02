@@ -1,0 +1,136 @@
+/* ==========================================================================
+   OPTIMI — thème commun aligné sur l'outil OPTIMI Autopilote (déc. 2026)
+   Papier crème, encre marine, or posé avec parcimonie. Mode sombre automatique.
+   Chargé en dernier dans <head> : redéfinit les variables historiques des pages
+   (--navy, --gold, --cream, --text…) pour que tout le site suive la même charte.
+   ========================================================================== */
+
+:root {
+  /* Charte Autopilote */
+  --papier:  #f7f3ea;
+  --papier2: #f0e9da;
+  --carte:   #fffdf8;
+  --encre:   #14233b;
+  --encre2:  #4f586c;
+  --discret: #68708a;
+  --trait:   #e6dfcf;
+  --marine:  #14233b;
+  --marine2: #1d3150;
+  --or:      #b08d4c;
+  --or-txt:  #83631a;
+  --or-bg:   #f4ead6;
+  --vert:    #2b7350;
+  --rouge:   #ad3f34;
+  --r:       14px;
+  --ombre:   0 10px 30px rgba(20,35,59,.07);
+  --ink:     var(--encre);       /* couleur de titre / texte fort */
+
+  /* Variables historiques des pages, remappées */
+  --navy:        var(--marine);
+  --navy-mid:    var(--marine2);
+  --white:       #fffdf8;         /* texte clair sur fond marine */
+  --cream:       var(--papier);
+  --warm:        var(--papier);
+  --warm-bg:     var(--papier);
+  --card-bg:     var(--papier2);
+  --card:        var(--papier2);
+  --gold:        var(--or);
+  --gold-light:  #e3cf9f;
+  --gold-pale:   var(--or-bg);
+  --gold-soft:   var(--or-bg);
+  --gold-border: rgba(176,141,76,.45);
+  --gold-dark:   var(--or-txt);
+  --text:        var(--encre);
+  --text-muted:  var(--encre2);
+  --muted:       var(--encre2);
+  --text-subtle: var(--discret);
+  --border:      var(--trait);
+  --border-soft: #efe8da;
+  --green:       var(--vert);
+  --green-bg:    #e6f0ea;
+  --success:     var(--vert);
+  --danger:      var(--rouge);
+  --red:         var(--rouge);
+  --radius:      var(--r);
+  --radius-sm:   10px;
+  --shadow-soft: var(--ombre);
+  --shadow-md:   var(--ombre);
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --papier:  #0f1a2b;
+    --papier2: #132036;
+    --carte:   #16233a;
+    --encre:   #eef0f4;
+    --encre2:  #b4bccb;
+    --discret: #8e98ab;
+    --trait:   #26344d;
+    --marine:  #0a1322;
+    --marine2: #16233a;
+    --or:      #d3ad66;
+    --or-txt:  #e2c27a;
+    --or-bg:   #2e2715;
+    --vert:    #5fb487;
+    --rouge:   #e07a6e;
+    --ombre:   0 10px 30px rgba(0,0,0,.25);
+    --gold-light:  #6b5a33;
+    --gold-border: rgba(211,173,102,.45);
+    --border-soft: #1f2d45;
+    --green-bg:    #15302a;
+  }
+  img { opacity: .94; }
+}
+
+/* ── Base ─────────────────────────────────────────────────────────────── */
+html, body { background: var(--papier); color: var(--encre); }
+body {
+  font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif !important;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: hidden;
+}
+h1, h2, h3,
+.hero-title, .section-title, .page-title {
+  font-family: 'Fraunces', Georgia, 'Times New Roman', serif !important;
+  font-weight: 500 !important;
+  letter-spacing: -0.01em !important;
+  line-height: 1.18;
+  font-optical-sizing: auto;
+}
+h1 em, h2 em, h3 em { font-style: italic; font-weight: 500; }
+h4, h5, h6 { font-family: 'Inter', sans-serif !important; }
+h1, h2, h3, h4 { color: var(--ink); }
+
+a { text-underline-offset: 2px; }
+::selection { background: var(--or-bg); color: var(--encre); }
+
+/* ── Sans effets : pas de verre dépoli ni de halos ────────────────────── */
+* { backdrop-filter: none !important; -webkit-backdrop-filter: none !important; text-shadow: none !important; }
+
+/* ── Boutons : hauteur tactile, retour immédiat ───────────────────────── */
+button, .btn, [class*="btn-"], [class^="btn"], input[type="submit"] {
+  min-height: 44px;
+  transition: background-color .15s ease, border-color .15s ease, box-shadow .15s ease, transform .1s ease;
+}
+button:active, .btn:active, [class*="btn-"]:active, input[type="submit"]:active { transform: translateY(1px); }
+:focus-visible { outline: 2px solid var(--or); outline-offset: 2px; }
+
+/* ── Champs de formulaire ─────────────────────────────────────────────── */
+input, select, textarea {
+  background-color: var(--carte);
+  color: var(--encre);
+  border-color: var(--trait);
+}
+input::placeholder, textarea::placeholder { color: var(--discret); }
+
+/* ── Mobile d'abord ───────────────────────────────────────────────────── */
+img, video, iframe, table { max-width: 100%; }
+@media (max-width: 640px) {
+  body { overflow-x: hidden; }
+}
+
+/* ── Mouvement réduit ─────────────────────────────────────────────────── */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }
+}

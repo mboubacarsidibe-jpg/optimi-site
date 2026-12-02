@@ -12,25 +12,25 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"/></noscript>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-:root{--navy:#0B1828;--white:#FFFFFF;--cream:#FAFAF8;--gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(201,165,83,0.08);--text:#1C1C2E;--text-muted:#6B6B80;--border:#E5E0D7;--radius:16px;--green:#2E8B57;--red:#C04040;}
-body{font-family:'Inter',sans-serif;color:var(--text);background:var(--white);line-height:1.7;}
-h1,h2,h3 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--navy); }
+:root{--navy:#0B1828;--white:#FFFFFF;--cream:#FAFAF8;--gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(176,141,76,0.08);--text:#1C1C2E;--text-muted:#6B6B80;--border:#E5E0D7;--radius:16px;--green:#2E8B57;--red:#C04040;}
+body{font-family:'Inter',sans-serif;color:var(--text);background:var(--carte);line-height:1.7;}
+h1,h2,h3 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--ink); }
 h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
 .container{max-width:780px;margin:0 auto;padding:60px 5% 80px;}
-.cover{text-align:center;padding:100px 5% 80px;background:linear-gradient(135deg,#FAFAF8 0%,#F5EFE0 100%);border-bottom:3px solid var(--gold);}
-.cover .brand{font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;font-size:1.4rem;color:var(--navy);letter-spacing:.06em;margin-bottom:1.5rem;}
+.cover{text-align:center;padding:100px 5% 80px;background:linear-gradient(135deg,var(--cream) 0%,#F5EFE0 100%);border-bottom:3px solid var(--gold);}
+.cover .brand{font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;font-size:1.4rem;color:var(--ink);letter-spacing:.06em;margin-bottom:1.5rem;}
 .cover .brand span{color:var(--gold-dark);}
 .cover h1{font-size:clamp(2rem,5vw,3.2rem);margin-bottom:1rem;}
 .cover .subtitle{font-size:1.1rem;color:var(--text-muted);max-width:520px;margin:0 auto;line-height:1.6;}
 .cover .meta{margin-top:3rem;font-size:0.85rem;color:var(--text-muted);}
 section{margin-bottom:3rem;}
 section h2{font-size:1.6rem;margin-bottom:1.2rem;border-bottom:2px solid var(--gold);padding-bottom:0.5rem;display:inline-block;}
-section h3{font-size:1.15rem;font-family:'Inter',sans-serif;font-weight:700;margin-top:1.5rem;margin-bottom:0.6rem;color:var(--navy);}
+section h3{font-size:1.15rem;font-family:'Inter',sans-serif;font-weight:700;margin-top:1.5rem;margin-bottom:0.6rem;color:var(--ink);}
 p{margin-bottom:1rem;}
 ul,ol{padding-left:1.4rem;margin-bottom:1rem;}
 li{margin-bottom:0.5rem;line-height:1.65;}
 .callout{background:var(--gold-soft);border-left:4px solid var(--gold);padding:1.25rem 1.5rem;margin:1.5rem 0;border-radius:0 var(--radius) var(--radius) 0;}
-.callout strong{color:var(--navy);}
+.callout strong{color:var(--ink);}
 .box-do{background:#F0F8F2;border-left:4px solid var(--green);padding:1.25rem 1.5rem;margin:1rem 0;border-radius:0 var(--radius) var(--radius) 0;}
 .box-dont{background:#FBF1F1;border-left:4px solid var(--red);padding:1.25rem 1.5rem;margin:1rem 0;border-radius:0 var(--radius) var(--radius) 0;}
 .box-do strong, .box-dont strong{display:block;margin-bottom:0.4rem;}
@@ -38,15 +38,15 @@ li{margin-bottom:0.5rem;line-height:1.65;}
 .box-dont strong{color:var(--red);}
 .steps{counter-reset:step;}
 .steps .step{counter-increment:step;display:flex;gap:1rem;margin-bottom:1.25rem;align-items:flex-start;}
-.steps .step::before{content:counter(step);background:var(--gold);color:var(--navy);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;}
+.steps .step::before{content:counter(step);background:var(--gold);color:var(--ink);width:30px;height:30px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:700;flex-shrink:0;font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;}
 .steps .step-content{flex:1;}
 .steps .step-content strong{display:block;margin-bottom:0.25rem;}
 .questions{background:var(--cream);border:1px solid var(--border);border-radius:var(--radius);padding:1.5rem 1.75rem;margin:1.5rem 0;}
 .questions h3{margin-top:0;}
 .questions ol li{margin-bottom:0.85rem;line-height:1.6;}
-.questions li strong{display:block;color:var(--navy);font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;margin-bottom:0.25rem;font-size:1.05rem;}
+.questions li strong{display:block;color:var(--ink);font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;margin-bottom:0.25rem;font-size:1.05rem;}
 .consent-box{background:#F8F4E8;border:2px solid var(--gold);border-radius:var(--radius);padding:1.5rem 1.75rem;margin:2rem 0;font-size:0.92rem;}
-.consent-box h3{margin-top:0;color:var(--navy);}
+.consent-box h3{margin-top:0;color:var(--ink);}
 .send-info{background:var(--navy);color:var(--white);padding:2rem;border-radius:var(--radius);margin-top:3rem;text-align:center;}
 .send-info h2{color:var(--white);border-color:var(--gold);}
 .send-info a{color:var(--gold);text-decoration:none;font-weight:600;}
@@ -59,6 +59,10 @@ li{margin-bottom:0.5rem;line-height:1.65;}
 }
 </style>
 <link rel="stylesheet" href="cookie-consent.css">
+
+  <!-- Thème OPTIMI (charte Autopilote) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/optimi-theme.css" />
 </head>
 <body>
 
@@ -73,8 +77,8 @@ li{margin-bottom:0.5rem;line-height:1.65;}
 
 <section>
   <h2>Pourquoi votre témoignage compte</h2>
-  <p>Vos résultats parlent d'eux-mêmes - mais entendre les choses directement de votre voix a un impact <strong>x10</strong> auprès de futurs propriétaires hésitants.</p>
-  <p>Un témoignage selfie de 60 à 90 secondes peut nous aider à toucher des dizaines de propriétaires comme vous, à leur faire gagner du temps et de l'argent. Et en passant, à renforcer la cohorte OPTIMI.</p>
+  <p>Vos résultats parlent d'eux-mêmes - mais entendre les choses directement de votre voix a <strong>bien plus d'impact</strong> auprès de futurs propriétaires hésitants.</p>
+  <p>Un témoignage selfie de 60 à 90 secondes peut nous aider à toucher des dizaines de propriétaires comme vous, à leur faire gagner du temps et de l'argent.</p>
   <div class="callout">
     <strong>Bonne nouvelle :</strong> ce n'est pas un tournage pro. C'est <strong>vous, votre téléphone, 5-10 minutes</strong>. Plus c'est authentique, mieux c'est.
   </div>
@@ -129,7 +133,7 @@ li{margin-bottom:0.5rem;line-height:1.65;}
 
 <section>
   <div class="questions">
-    <h3>📋 Vos 6 questions guides</h3>
+    <h3>Vos 6 questions guides</h3>
     <p style="margin-bottom:1.25rem;font-size:0.95rem;">Filmez une réponse par question (séquences courtes 10-30 secondes chacune). Notre équipe assemblera. <strong>N'essayez pas de tout faire en une prise.</strong></p>
     <ol>
       <li><strong>1. Présentez-vous</strong> "Je m'appelle [prénom], je suis [profession/situation], et je gère [N] biens en location courte durée à [ville]."</li>
@@ -137,7 +141,7 @@ li{margin-bottom:0.5rem;line-height:1.65;}
       <li><strong>3. Pourquoi avoir choisi OPTIMI plutôt qu'une autre solution ?</strong> "Ce qui m'a convaincu, c'est..."</li>
       <li><strong>4. Quel est le résultat concret depuis ?</strong> "Aujourd'hui, [chiffre, sensation, temps libéré]." (les chiffres parlent fort - n'ayez pas peur d'en partager)</li>
       <li><strong>5. Qu'est-ce qui vous a le plus surpris ?</strong> "Ce que je n'avais pas anticipé, c'est..."</li>
-      <li><strong>6. Vous le recommanderiez à qui ?</strong> "Si vous êtes [type de personne], OPTIMI peut vraiment vous changer la vie." (parlez à votre 'vous d'avant')</li>
+      <li><strong>6. Vous le recommanderiez à qui ?</strong> "Si vous êtes [type de personne], je vous le recommande parce que…" (parlez à votre 'vous d'avant')</li>
     </ol>
   </div>
 </section>
@@ -149,9 +153,9 @@ li{margin-bottom:0.5rem;line-height:1.65;}
     <strong>✓ À FAIRE</strong>
     <ul style="margin:0;">
       <li>Parlez naturellement, comme à un ami</li>
-      <li>Utilisez des chiffres précis si vous les connaissez ("+28%", "31 000€/an", "8h gagnées par semaine")</li>
+      <li>Utilisez vos chiffres réels si vous les connaissez (évolution de vos revenus, heures gagnées par semaine…)</li>
       <li>Regardez la caméra (le petit cercle en haut de votre téléphone)</li>
-      <li>Sourriez quand c'est sincère</li>
+      <li>Souriez quand c'est sincère</li>
       <li>Recommencez si vous bafouillez - pas grave, on garde la meilleure prise</li>
       <li>Soyez vous-même - les bafouilles légères rendent plus authentique</li>
     </ul>
@@ -182,7 +186,7 @@ li{margin-bottom:0.5rem;line-height:1.65;}
 
 <section>
   <div class="consent-box">
-    <h3>🔒 Consentement utilisation publicitaire (RGPD)</h3>
+    <h3>Consentement utilisation publicitaire (RGPD)</h3>
     <p>En nous envoyant votre vidéo, vous nous autorisez à l'utiliser à des fins promotionnelles d'OPTIMI Group : sur nos pages réseaux sociaux (Instagram, TikTok, YouTube, LinkedIn, Facebook), sur nos campagnes publicitaires payantes, sur notre site web, et dans nos communications email pour une durée de <strong>3 ans renouvelable</strong>.</p>
     <p>Vous pouvez retirer cette autorisation à tout moment en nous écrivant à <strong>contactoptgroup@gmail.com</strong>. Dans ce cas, nous retirerons votre vidéo de tous nos supports sous 30 jours.</p>
     <p>Aucune information personnelle (nom complet, adresse exacte) ne sera utilisée sans votre accord explicite préalable, en plus de cette autorisation.</p>
@@ -202,8 +206,7 @@ li{margin-bottom:0.5rem;line-height:1.65;}
 <section>
   <h2>Merci !</h2>
   <p>Votre témoignage est précieux. Il aidera concrètement d'autres propriétaires comme vous à choisir la bonne voie.</p>
-  <p>En remerciement, vous recevez : <strong>1 mois de commission gratuite</strong> sur votre prochain mois de mandat (valeur 200-450€ selon votre profil).</p>
-  <p>Si vous avez la moindre question pendant le tournage, écrivez à <a href="mailto:contactoptgroup@gmail.com" style="color:var(--gold);">contactoptgroup@gmail.com</a> - on est là.</p>
+    <p>Si vous avez la moindre question pendant le tournage, écrivez à <a href="mailto:contactoptgroup@gmail.com" style="color:var(--gold);">contactoptgroup@gmail.com</a> - on est là.</p>
 </section>
 
 <div class="footer-note">

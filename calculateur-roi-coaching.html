@@ -4,7 +4,7 @@
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
 <title>Calculateur ROI Coaching Airbnb - Méthode 360 | OPTIMI</title>
-<meta name="description" content="Calculez en 30 secondes le ROI du coaching OPTIMI Méthode Rentabilité 360 : combien gagneriez-vous en plus, et en combien de mois se rembourse-t-il ?"/>
+<meta name="description" content="Simulez en 30 secondes le retour sur investissement du coaching OPTIMI Méthode Rentabilité 360 (2 499 € les 4 séances), à partir de vos revenus et de votre propre hypothèse. Exemple indicatif, non contractuel."/>
 <meta name="robots" content="index, follow"/>
 <meta name="author" content="OPTIMI GROUP"/>
 <meta name="keywords" content="calculateur ROI coaching airbnb, rentabilité coaching location courte durée, simulation revenus airbnb, méthode rentabilité 360"/>
@@ -16,7 +16,7 @@
 <meta property="og:type" content="website"/>
 <meta property="og:site_name" content="OPTIMI Group"/>
 <meta property="og:title" content="Calculateur ROI Coaching - Méthode Rentabilité 360"/>
-<meta property="og:description" content="En 30 secondes : combien le programme coaching OPTIMI va vous rapporter, et en combien de mois il se rembourse."/>
+<meta property="og:description" content="En 30 secondes, simulez ce que le programme coaching OPTIMI pourrait vous rapporter, selon vos propres hypothèses. Exemple indicatif, non contractuel."/>
 <meta property="og:url" content="https://optimi-groupe.com/calculateur-roi-coaching.html"/>
 <meta property="og:image" content="https://optimi-groupe.com/og-image.jpg"/>
 <meta property="og:locale" content="fr_FR"/>
@@ -24,7 +24,7 @@
 <!-- Twitter Card -->
 <meta name="twitter:card" content="summary_large_image"/>
 <meta name="twitter:title" content="Calculateur ROI Coaching Airbnb - OPTIMI"/>
-<meta name="twitter:description" content="Combien gagneriez-vous en plus avec +20 % de revenus ?"/>
+<meta name="twitter:description" content="Simulez le retour sur investissement du coaching OPTIMI à partir de vos propres hypothèses. Exemple indicatif, non contractuel."/>
 <meta name="twitter:image" content="https://optimi-groupe.com/og-image.jpg"/>
 
 <link rel="preconnect" href="https://fonts.googleapis.com"/>
@@ -36,7 +36,7 @@
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
 :root{
   --navy:#0B1828;--white:#FFFFFF;--cream:#FAFAF8;--card:#F4F1EC;
-  --gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(201,165,83,0.08);--gold-border:rgba(201,165,83,0.4);
+  --gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(176,141,76,0.08);--gold-border:rgba(176,141,76,0.4);
   --green:#16a34a;--green-soft:rgba(22,163,74,0.08);
   --text:#1C1C2E;--text-muted:#6B6B80;--text-subtle:#9A9AAB;
   --border:#E5E0D7;--border-soft:#EFEAE0;
@@ -45,13 +45,13 @@
 }
 html{scroll-behavior:smooth;}
 body{font-family:'Inter',sans-serif;color:var(--text);background:var(--cream);line-height:1.6;overflow-x:hidden;}
-h1,h2,h3,h4 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--navy); }
+h1,h2,h3,h4 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--ink); }
 h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
 a{color:var(--gold-dark);text-decoration:none;}
 a:hover{text-decoration:underline;}
 
 /* NAV */
-nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-filter:blur(14px);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid rgba(201,165,83,0.18);}
+nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-filter:blur(14px);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid rgba(176,141,76,0.18);}
 .nav-logo{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:1.25rem;color:var(--white);letter-spacing:0.04em;font-weight:700;}
 .nav-logo span{color:var(--gold);}
 .nav-back{color:rgba(255,255,255,0.75);font-size:0.85rem;}
@@ -59,10 +59,10 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 
 /* HERO */
 .calc-hero{
-  background:linear-gradient(160deg,#060f1a 0%,#0B1828 50%,#0f2438 100%);
+  background:linear-gradient(160deg,#060f1a 0%,var(--navy) 50%,#0f2438 100%);
   padding:64px 5% 72px;text-align:center;position:relative;overflow:hidden;
 }
-.calc-hero::before{content:'';position:absolute;top:-30%;right:-10%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(201,165,83,0.07) 0%,transparent 60%);pointer-events:none;}
+.calc-hero::before{content:'';position:absolute;top:-30%;right:-10%;width:500px;height:500px;border-radius:50%;background:radial-gradient(circle,rgba(176,141,76,0.07) 0%,transparent 60%);pointer-events:none;}
 .calc-hero-inner{max-width:760px;margin:0 auto;position:relative;z-index:1;}
 .calc-badge{
   display:inline-block;background:var(--gold-soft);
@@ -87,7 +87,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 .calc-main-inner{max-width:760px;margin:0 auto;}
 
 .calc-card{
-  background:var(--white);border:1px solid var(--border);
+  background:var(--carte);border:1px solid var(--border);
   border-radius:var(--radius);padding:3rem 2.5rem;
   box-shadow:var(--shadow-md);
 }
@@ -103,7 +103,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 }
 .calc-step h3{
   font-family:'Inter',sans-serif;font-size:1.25rem;
-  color:var(--navy);margin-bottom:1.25rem;line-height:1.3;
+  color:var(--ink);margin-bottom:1.25rem;line-height:1.3;
   font-weight:700;
 }
 
@@ -113,13 +113,13 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 .calc-revenue-input input{
   width:100%;padding:1.4rem 1.4rem 1.4rem 4rem;
   font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size:2.5rem;font-weight:700;color:var(--navy);
+  font-size:2.5rem;font-weight:700;color:var(--ink);
   background:var(--cream);border:2px solid var(--border);
   border-radius:var(--radius);outline:none;
   transition:border-color .2s,background .2s;
   letter-spacing:-0.02em;
 }
-.calc-revenue-input input:focus{border-color:var(--gold);background:var(--white);}
+.calc-revenue-input input:focus{border-color:var(--gold);background:var(--carte);}
 .calc-revenue-input input::placeholder{color:var(--text-subtle);font-size:1.5rem;font-style:italic;}
 .calc-revenue-input .currency{
   position:absolute;top:50%;left:1.5rem;transform:translateY(-50%);
@@ -137,26 +137,26 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 }
 .calc-quick-options button{
   padding:0.5rem 0.95rem;
-  background:var(--white);border:1.5px solid var(--border);
+  background:var(--carte);border:1.5px solid var(--border);
   border-radius:100px;font-size:0.82rem;color:var(--text);
   cursor:pointer;font-family:'Inter',sans-serif;font-weight:500;
   transition:all .2s;
 }
-.calc-quick-options button:hover{border-color:var(--gold);color:var(--navy);}
+.calc-quick-options button:hover{border-color:var(--gold);color:var(--ink);}
 .calc-quick-options button.active{background:var(--navy);color:var(--white);border-color:var(--navy);}
 
 .calc-cta-row{
   margin-top:2.5rem;text-align:center;
 }
 .calc-btn-primary{
-  background:var(--gold);color:var(--navy);
+  background:var(--gold);color:var(--ink);
   padding:1.1rem 2.5rem;border:none;border-radius:var(--radius-sm);
   font-weight:800;font-size:1rem;cursor:pointer;
   font-family:'Inter',sans-serif;
   transition:all .2s;letter-spacing:-0.005em;
-  box-shadow:0 4px 20px rgba(201,165,83,0.25);
+  box-shadow:0 4px 20px rgba(176,141,76,0.25);
 }
-.calc-btn-primary:hover{background:#d4b060;transform:translateY(-2px);box-shadow:0 8px 30px rgba(201,165,83,0.35);}
+.calc-btn-primary:hover{background:#d4b060;transform:translateY(-2px);box-shadow:0 8px 30px rgba(176,141,76,0.35);}
 .calc-btn-primary:disabled{opacity:0.4;cursor:not-allowed;transform:none;}
 
 /* RESULTS STAGE */
@@ -170,7 +170,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
   text-transform:uppercase;color:var(--gold-dark);margin-bottom:0.85rem;
 }
 .calc-results-head h2{
-  font-size:clamp(1.4rem,3vw,2rem);color:var(--navy);
+  font-size:clamp(1.4rem,3vw,2rem);color:var(--ink);
   margin-bottom:0.5rem;line-height:1.2;letter-spacing:-0.02em;
 }
 .calc-results-head p{
@@ -185,7 +185,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
   border-radius:var(--radius);padding:1.5rem 1.25rem;text-align:center;
 }
 .calc-result-cell.highlight{
-  background:linear-gradient(135deg,var(--gold-soft) 0%,rgba(201,165,83,0.15) 100%);
+  background:linear-gradient(135deg,var(--gold-soft) 0%,rgba(176,141,76,0.15) 100%);
   border-color:var(--gold-border);
 }
 .calc-result-cell-label{
@@ -196,7 +196,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 .calc-result-cell strong{
   display:block;font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;
-  color:var(--navy);line-height:1;letter-spacing:-0.02em;
+  color:var(--ink);line-height:1;letter-spacing:-0.02em;
 }
 .calc-result-cell.highlight strong{color:var(--gold);}
 .calc-result-cell-sub{
@@ -228,7 +228,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 }
 .calc-email-capture h4{
   font-family:'Inter',sans-serif;font-size:1rem;
-  font-weight:700;color:var(--navy);margin-bottom:0.4rem;
+  font-weight:700;color:var(--ink);margin-bottom:0.4rem;
 }
 .calc-email-capture p{
   font-size:0.88rem;color:var(--text-muted);
@@ -239,7 +239,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 }
 .calc-email-form input{
   flex:1;padding:0.85rem 1.1rem;
-  background:var(--white);border:1.5px solid var(--border);
+  background:var(--carte);border:1.5px solid var(--border);
   border-radius:var(--radius-sm);font-size:0.92rem;
   font-family:'Inter',sans-serif;outline:none;
 }
@@ -272,14 +272,14 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 }
 .calc-audit-cta h4{
   font-family:'Inter',sans-serif;font-size:1.1rem;
-  font-weight:700;color:var(--navy);margin-bottom:0.65rem;
+  font-weight:700;color:var(--ink);margin-bottom:0.65rem;
 }
 .calc-audit-cta p{
   font-size:0.92rem;color:var(--text-muted);
   margin-bottom:1.25rem;line-height:1.65;
 }
 .calc-audit-link{
-  display:inline-block;background:var(--gold);color:var(--navy);
+  display:inline-block;background:var(--gold);color:var(--ink);
   padding:0.95rem 2rem;border-radius:var(--radius-sm);
   font-weight:700;font-size:0.95rem;
   text-decoration:none;transition:all .2s;
@@ -288,7 +288,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 
 /* TRUST */
 .calc-trust{
-  background:var(--white);padding:64px 5%;
+  background:var(--carte);padding:64px 5%;
   border-top:1px solid var(--border-soft);
 }
 .calc-trust-inner{
@@ -301,7 +301,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 .calc-trust-text{
   font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
   font-size:clamp(1.25rem,2.5vw,1.65rem);
-  color:var(--navy);line-height:1.45;letter-spacing:-0.01em;
+  color:var(--ink);line-height:1.45;letter-spacing:-0.01em;
   font-weight:400;
 }
 .calc-trust-text strong{font-weight:700;color:var(--gold);}
@@ -315,7 +315,7 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 }
 .calc-trust-stat strong{
   display:block;font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
-  font-size:1.65rem;font-weight:700;color:var(--navy);
+  font-size:1.65rem;font-weight:700;color:var(--ink);
   letter-spacing:-0.02em;
 }
 .calc-trust-stat span{
@@ -357,11 +357,10 @@ footer a:hover{color:var(--gold);text-decoration:none;}
 <!-- Google Ads -->
 
 <link rel="stylesheet" href="cookie-consent.css">
-<script>window.__OPTIMI_GTAG_EVENT = ['roi_calc_complete', {
-      'event_category':'lead_magnet',
-      'event_label':'roi-coaching',
-      'value': revenue
-    }];</script>
+
+  <!-- Thème OPTIMI (charte Autopilote) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/optimi-theme.css" />
 </head>
 <body>
 
@@ -373,9 +372,9 @@ footer a:hover{color:var(--gold);text-decoration:none;}
 <!-- HERO -->
 <section class="calc-hero">
   <div class="calc-hero-inner">
-    <div class="calc-badge">⚡ Calculateur · 30 secondes</div>
-    <h1>Combien le coaching <em>Méthode Rentabilité 360</em> va vous rapporter ?</h1>
-    <p>Entrez vos revenus Airbnb actuels - découvrez en 30 secondes votre gain mensuel potentiel, votre retour sur investissement et le délai de remboursement du programme.</p>
+    <div class="calc-badge">Calculateur · 30 secondes</div>
+    <h1>Combien le coaching <em>Méthode Rentabilité 360</em> pourrait-il vous rapporter ?</h1>
+    <p>Entrez vos revenus Airbnb actuels et l'augmentation que vous visez : en 30 secondes, vous obtenez une simulation du gain mensuel, du retour sur investissement et du délai de remboursement du programme. Exemple indicatif, non contractuel.</p>
   </div>
 </section>
 
@@ -387,7 +386,7 @@ footer a:hover{color:var(--gold);text-decoration:none;}
       <!-- Input stage -->
       <div class="calc-input-area" id="inputArea">
         <div class="calc-step">
-          <span class="calc-step-label">Étape 1/1</span>
+          <span class="calc-step-label">Étape 1/2</span>
           <h3>Quels sont vos revenus Airbnb actuels ? <span style="color:var(--text-muted);font-size:0.85rem;font-weight:400;">(par mois, en moyenne)</span></h3>
           <div class="calc-revenue-input">
             <span class="currency">€</span>
@@ -404,6 +403,17 @@ footer a:hover{color:var(--gold);text-decoration:none;}
           </div>
         </div>
 
+        <div class="calc-step">
+          <span class="calc-step-label">Étape 2/2</span>
+          <h3>Quelle augmentation de revenus voulez-vous simuler ? <span style="color:var(--text-muted);font-size:0.85rem;font-weight:400;">(votre propre hypothèse, en %)</span></h3>
+          <div class="calc-revenue-input">
+            <span class="currency">+</span>
+            <input type="number" id="upliftInput" aria-label="Augmentation de revenus à simuler, en pourcentage" placeholder="Votre hypothèse" min="1" max="100" step="1"/>
+            <span class="suffix">%</span>
+          </div>
+          <p style="font-size:0.8rem;color:var(--text-muted);margin-top:0.75rem;line-height:1.55;">OPTIMI ne garantit aucun résultat : les revenus dépendent de votre bien, de votre marché et de la mise en œuvre du plan d'action.</p>
+        </div>
+
         <div class="calc-cta-row">
           <button type="button" class="calc-btn-primary" id="calcBtn">Calculer mon ROI →</button>
         </div>
@@ -413,15 +423,15 @@ footer a:hover{color:var(--gold);text-decoration:none;}
       <div class="calc-results" id="resultsArea">
         <div class="calc-results-head">
           <div class="calc-results-label">Votre projection</div>
-          <h2>Voici ce que la <em style="color:var(--gold);font-style:normal;">Méthode Rentabilité 360</em> peut vous rapporter</h2>
-          <p>Sur la base de notre garantie de +20 % de revenu net en 60 jours, appliquée sur 100+ biens parisiens.</p>
+          <h2>Ce que la <em style="color:var(--gold);font-style:normal;">Méthode Rentabilité 360</em> pourrait vous rapporter, selon votre hypothèse</h2>
+          <p><strong>Exemple indicatif, non contractuel.</strong> Calcul fondé uniquement sur vos revenus actuels et l'augmentation que vous avez choisi de simuler. OPTIMI ne garantit aucun résultat de revenus.</p>
         </div>
 
         <div class="calc-result-grid">
           <div class="calc-result-cell highlight">
             <div class="calc-result-cell-label">Gain mensuel</div>
             <strong id="resGainMonth">+0€</strong>
-            <span class="calc-result-cell-sub">+20 % de revenus</span>
+            <span class="calc-result-cell-sub" id="resUpliftSub">selon votre hypothèse</span>
           </div>
           <div class="calc-result-cell highlight">
             <div class="calc-result-cell-label">Gain annuel</div>
@@ -430,8 +440,8 @@ footer a:hover{color:var(--gold);text-decoration:none;}
           </div>
           <div class="calc-result-cell">
             <div class="calc-result-cell-label">Coût programme</div>
-            <strong>2 191€</strong>
-            <span class="calc-result-cell-sub">paiement unique</span>
+            <strong>2&nbsp;499&nbsp;€</strong>
+            <span class="calc-result-cell-sub">les 4 séances</span>
           </div>
           <div class="calc-result-cell">
             <div class="calc-result-cell-label">Remboursé en</div>
@@ -443,13 +453,13 @@ footer a:hover{color:var(--gold);text-decoration:none;}
         <div class="roi-visual">
           <div class="roi-visual-label">ROI 12 mois</div>
           <div class="roi-visual-text" id="resROI">
-            Votre investissement de <strong>2 191€</strong> génère <strong>0€ de gain</strong> sur 12 mois - soit un ROI de <strong>0×</strong>.
+            Avec votre hypothèse, un investissement de <strong>2&nbsp;499&nbsp;€</strong> correspondrait à <strong>0€ de gain</strong> sur 12 mois - soit un ROI de <strong>0×</strong>.
           </div>
         </div>
 
         <!-- Email capture for detailed report -->
         <div class="calc-email-capture" id="emailCapture">
-          <h4>📩 Recevez le rapport personnalisé détaillé</h4>
+          <h4>Recevez le rapport personnalisé détaillé</h4>
           <p>Comparatif fiscal LMNP/LMP adapté à votre profil + 5 leviers spécifiques d'optimisation pour votre niveau de revenus + simulation complète.</p>
           <div class="calc-email-form">
             <input type="email" id="emailInput" aria-label="Votre email" placeholder="Votre email" autocomplete="email"/>
@@ -477,26 +487,26 @@ footer a:hover{color:var(--gold);text-decoration:none;}
 <!-- TRUST -->
 <section class="calc-trust">
   <div class="calc-trust-inner">
-    <div class="calc-trust-label">Ces chiffres sont-ils crédibles ?</div>
+    <div class="calc-trust-label">D'où viennent ces chiffres ?</div>
     <p class="calc-trust-text">
-      L'estimation +20 % n'est pas marketing. C'est notre <strong>garantie contractuelle</strong> appliquée sur 100+ biens à Paris en ce moment. Et si nous ne tenons pas, <strong>nous continuons gratuitement</strong> jusqu'à y parvenir.
+      Cette simulation applique <strong>votre propre hypothèse</strong> à vos revenus actuels. C'est un exemple indicatif, non contractuel : OPTIMI ne garantit aucun résultat de revenus. Voici nos chiffres réels.
     </p>
     <div class="calc-trust-stats">
       <div class="calc-trust-stat">
-        <strong>15M€+</strong>
-        <span>générés pour clients</span>
+        <strong>40+</strong>
+        <span>logements gérés à Paris et en Île-de-France</span>
       </div>
       <div class="calc-trust-stat">
-        <strong>337+</strong>
-        <span>biens gérés</span>
+        <strong>200+</strong>
+        <span>hôtes accompagnés</span>
       </div>
       <div class="calc-trust-stat">
-        <strong>+20 %</strong>
-        <span>revenus garantis</span>
+        <strong>+44&nbsp;%</strong>
+        <span>de revenus nets en 12 mois · étude de cas, appartement près des Invalides</span>
       </div>
       <div class="calc-trust-stat">
-        <strong>4.9★</strong>
-        <span>note hôte moyenne</span>
+        <strong>+37&nbsp;%</strong>
+        <span>de revenus nets en 11 mois · étude de cas, deux appartements près du Trocadéro</span>
       </div>
     </div>
   </div>
@@ -519,8 +529,8 @@ footer a:hover{color:var(--gold);text-decoration:none;}
 
 <script>
 const fmt = (n) => Math.round(n).toLocaleString('fr-FR') + '€';
-const COST = 2191; // Programme coaching paiement unique
-const UPLIFT = 0.20; // Garantie +20 % de revenu net
+const COST = 2499; // Méthode Rentabilité 360 : 2 499 € les 4 séances
+// Pas de taux d'augmentation par défaut : le visiteur saisit sa propre hypothèse (exemple indicatif, non contractuel)
 
 // Quick option chips
 document.querySelectorAll('.calc-quick-options button').forEach(btn => {
@@ -544,6 +554,13 @@ document.getElementById('calcBtn').addEventListener('click', () => {
     document.getElementById('revenueInput').focus();
     return;
   }
+  const upliftPct = parseFloat(document.getElementById('upliftInput').value);
+  if (!upliftPct || upliftPct <= 0 || upliftPct > 100) {
+    document.getElementById('upliftInput').style.borderColor = '#ef4444';
+    document.getElementById('upliftInput').focus();
+    return;
+  }
+  const UPLIFT = upliftPct / 100;
 
   const gainMonth = revenue * UPLIFT;
   const gainYear = gainMonth * 12;
@@ -552,6 +569,7 @@ document.getElementById('calcBtn').addEventListener('click', () => {
 
   document.getElementById('resGainMonth').textContent = '+' + fmt(gainMonth);
   document.getElementById('resGainYear').textContent = '+' + fmt(gainYear);
+  document.getElementById('resUpliftSub').textContent = '+' + String(upliftPct).replace('.', ',') + ' % (votre hypothèse)';
 
   let paybackText;
   if (paybackMonths < 1) {
@@ -564,7 +582,7 @@ document.getElementById('calcBtn').addEventListener('click', () => {
   document.getElementById('resPayback').textContent = paybackText;
 
   document.getElementById('resROI').innerHTML =
-    'Votre investissement de <strong>2 191€</strong> génère <strong>' + fmt(gainYear) + ' de gain</strong> sur 12 mois - soit un ROI de <strong>' +
+    'Avec votre hypothèse, un investissement de <strong>2&nbsp;499&nbsp;€</strong> correspondrait à <strong>' + fmt(gainYear) + ' de gain</strong> sur 12 mois - soit un ROI de <strong>' +
     roiMultiple.toFixed(1).replace('.', ',') + '×</strong>.';
 
   // Hide input, show results
@@ -582,7 +600,7 @@ document.getElementById('calcBtn').addEventListener('click', () => {
   }
 
   // Save context for email
-  window._calcContext = {revenue, gainMonth, gainYear, paybackMonths, roiMultiple};
+  window._calcContext = {revenue, upliftPct, gainMonth, gainYear, paybackMonths, roiMultiple};
 });
 
 // Email capture submit
@@ -593,7 +611,7 @@ document.getElementById('emailSubmit').addEventListener('click', () => {
     return;
   }
   const ctx = window._calcContext || {};
-  const ctxMsg = 'Revenue actuel: ' + (ctx.revenue || '-') + '€/mois - Gain projeté: ' +
+  const ctxMsg = 'Revenue actuel: ' + (ctx.revenue || '-') + '€/mois - Hypothèse: +' + (ctx.upliftPct || '-') + '% - Gain projeté: ' +
     (ctx.gainYear ? Math.round(ctx.gainYear) + '€/an' : '-') +
     ' - ROI: ' + (ctx.roiMultiple ? ctx.roiMultiple.toFixed(1) + 'x' : '-');
   OPTIMI.submitLead({

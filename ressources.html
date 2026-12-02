@@ -25,20 +25,20 @@
 <noscript><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"/></noscript>
 <style>
 *,*::before,*::after{box-sizing:border-box;margin:0;padding:0;}
-:root{--navy:#0B1828;--white:#FFFFFF;--cream:#FAFAF8;--gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(201,165,83,0.08);--gold-border:rgba(201,165,83,0.4);--text:#1C1C2E;--text-muted:#6B6B80;--border:#E5E0D7;--radius:16px;--shadow-md:0 8px 32px rgba(0,0,0,0.08);}
+:root{--navy:#0B1828;--white:#FFFFFF;--cream:#FAFAF8;--gold:#C9A553;--gold-dark:#7A6020;--gold-soft:rgba(176,141,76,0.08);--gold-border:rgba(176,141,76,0.4);--text:#1C1C2E;--text-muted:#6B6B80;--border:#E5E0D7;--radius:16px;--shadow-md:0 8px 32px rgba(0,0,0,0.08);}
 html{scroll-behavior:smooth;}
 body{font-family:'Inter',sans-serif;color:var(--text);background:var(--cream);line-height:1.6;}
-h1,h2,h3 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--navy); }
+h1,h2,h3 { font-family: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif; line-height: 1.15; letter-spacing: -0.02em; font-weight: 700; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; color: var(--ink); }
 h1 { font-weight: 800; letter-spacing: -0.03em; line-height: 1.05; }
 a{color:var(--gold-dark);text-decoration:none;}
 a:hover{text-decoration:underline;}
-nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-filter:blur(14px);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid rgba(201,165,83,0.18);}
+nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-filter:blur(14px);padding:0 5%;display:flex;align-items:center;justify-content:space-between;height:64px;border-bottom:1px solid rgba(176,141,76,0.18);}
 .nav-logo{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;font-size:1.25rem;color:var(--white);letter-spacing:0.04em;font-weight:700;}
 .nav-logo span{color:var(--gold);}
 .nav-back{color:rgba(255,255,255,0.75);font-size:0.85rem;}
 .nav-back:hover{color:var(--gold);text-decoration:none;}
 
-.res-hero{background:linear-gradient(160deg,#060f1a 0%,#0B1828 100%);padding:80px 5% 64px;text-align:center;}
+.res-hero{background:linear-gradient(160deg,#060f1a 0%,var(--navy) 100%);padding:80px 5% 64px;text-align:center;}
 .res-hero h1{color:var(--white);font-size:clamp(2rem,4vw,3rem);font-weight:800;letter-spacing:-0.02em;line-height:1.1;margin-bottom:1rem;}
 .res-hero h1 em{color:var(--gold);font-style:italic;font-weight:600;}
 .res-hero p{color:rgba(255,255,255,0.78);font-size:1.05rem;max-width:600px;margin:0 auto;line-height:1.7;}
@@ -47,25 +47,25 @@ nav{position:sticky;top:0;z-index:100;background:rgba(11,24,40,0.97);backdrop-fi
 .res-grid-inner{max-width:1100px;margin:0 auto;}
 
 .res-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(320px,1fr));gap:1.5rem;}
-.res-card{background:var(--white);border:1px solid var(--border);border-radius:var(--radius);padding:0;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .3s,box-shadow .3s;text-decoration:none;color:inherit;}
+.res-card{background:var(--carte);border:1px solid var(--border);border-radius:var(--radius);padding:0;overflow:hidden;display:flex;flex-direction:column;transition:border-color .3s,transform .3s,box-shadow .3s;text-decoration:none;color:inherit;}
 .res-card:hover{border-color:var(--gold-border);transform:translateY(-4px);box-shadow:var(--shadow-md);text-decoration:none;}
-.res-card-cover{height:160px;background:linear-gradient(135deg,#0B1828 0%,#1a3350 100%);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;}
-.res-card-cover.guide{background:linear-gradient(135deg,#0B1828 0%,#1a3350 100%);}
+.res-card-cover{height:160px;background:linear-gradient(135deg,var(--navy) 0%,#1a3350 100%);position:relative;display:flex;align-items:center;justify-content:center;overflow:hidden;}
+.res-card-cover.guide{background:linear-gradient(135deg,var(--navy) 0%,#1a3350 100%);}
 .res-card-cover.calc{background:linear-gradient(135deg,#1a3350 0%,#2d5a8e 100%);}
 .res-card-cover.audit{background:linear-gradient(135deg,#1a4d3a 0%,#2d8a6f 100%);}
 .res-card-icon{font-size:3.5rem;}
-.res-card-badge{position:absolute;top:1rem;right:1rem;background:rgba(201,165,83,0.95);color:var(--navy);font-size:0.65rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;}
+.res-card-badge{position:absolute;top:1rem;right:1rem;background:rgba(176,141,76,0.95);color:var(--ink);font-size:0.65rem;font-weight:800;letter-spacing:0.1em;text-transform:uppercase;padding:0.3rem 0.7rem;border-radius:100px;}
 .res-card-body{padding:1.75rem;display:flex;flex-direction:column;flex:1;}
 .res-card-type{font-size:0.7rem;font-weight:700;letter-spacing:0.12em;text-transform:uppercase;color:var(--gold-dark);margin-bottom:0.6rem;}
-.res-card h3{font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;font-size:1.2rem;color:var(--navy);margin-bottom:0.75rem;line-height:1.3;font-weight:700;}
+.res-card h3{font-family:'Inter', -apple-system, BlinkMacSystemFont, sans-serif;font-size:1.2rem;color:var(--ink);margin-bottom:0.75rem;line-height:1.3;font-weight:700;}
 .res-card p{font-size:0.92rem;color:var(--text-muted);line-height:1.65;margin-bottom:1.25rem;flex:1;}
 .res-card-meta{display:flex;gap:1rem;font-size:0.75rem;color:var(--text-muted);margin-bottom:1rem;}
-.res-card-meta strong{color:var(--navy);font-weight:600;}
+.res-card-meta strong{color:var(--ink);font-weight:600;}
 .res-card-cta{display:inline-flex;align-items:center;gap:0.5rem;color:var(--gold-dark);font-weight:700;font-size:0.9rem;}
 .res-card-cta::after{content:'→';transition:transform .3s;}
 .res-card:hover .res-card-cta::after{transform:translateX(4px);}
 
-.coming-soon{background:var(--white);padding:60px 5%;border-top:1px solid var(--border);text-align:center;}
+.coming-soon{background:var(--carte);padding:60px 5%;border-top:1px solid var(--border);text-align:center;}
 .coming-soon-inner{max-width:680px;margin:0 auto;}
 .coming-soon h3{font-size:1.5rem;margin-bottom:1rem;}
 .coming-soon p{color:var(--text-muted);font-size:0.95rem;line-height:1.7;margin-bottom:1.5rem;}
@@ -81,6 +81,10 @@ footer a:hover{color:var(--gold);text-decoration:none;}
 </style>
 
 <link rel="stylesheet" href="cookie-consent.css">
+
+  <!-- Thème OPTIMI (charte Autopilote) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" /><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin /><link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..600;1,9..144,400..600&family=Inter:wght@400;500;600;700&display=swap" />
+  <link rel="stylesheet" href="/optimi-theme.css" />
 </head>
 <body>
 
@@ -91,7 +95,7 @@ footer a:hover{color:var(--gold);text-decoration:none;}
 
 <section class="res-hero">
   <h1>Ressources <em>gratuites</em> pour propriétaires Airbnb</h1>
-  <p>Tous nos outils premium en libre accès - guides, calculateurs, audits personnalisés. Conçus à partir de notre expertise sur 337+ biens en gestion active.</p>
+  <p>Tous nos outils en libre accès - guides, calculateurs, audits personnalisés. Conçus par l'équipe OPTIMI, qui gère plus de 40 logements à Paris et en Île-de-France, et accompagne plus de 200 hôtes en location courte durée.</p>
 </section>
 
 <section class="res-grid-section">
@@ -101,12 +105,12 @@ footer a:hover{color:var(--gold);text-decoration:none;}
       <a href="guide-airbnb-paris-2026" class="res-card">
         <div class="res-card-cover guide">
           <span class="res-card-icon">📘</span>
-          <span class="res-card-badge">Best-seller</span>
+          <span class="res-card-badge">Gratuit</span>
         </div>
         <div class="res-card-body">
           <div class="res-card-type">Guide PDF · 42 pages</div>
           <h3>Guide Expert Airbnb Paris 2026</h3>
-          <p>Réglementation 2026, fiscalité LMNP/LMP, tarification dynamique, simulations chiffrées par profil. La référence pour propriétaires parisiens.</p>
+          <p>Réglementation 2026, fiscalité LMNP/LMP, tarification dynamique, exemples chiffrés par profil (indicatifs, non contractuels). Pour les propriétaires parisiens.</p>
           <div class="res-card-meta"><strong>📄 42 pages</strong><strong>⏱ 30 min de lecture</strong></div>
           <span class="res-card-cta">Télécharger</span>
         </div>
@@ -120,7 +124,7 @@ footer a:hover{color:var(--gold);text-decoration:none;}
         <div class="res-card-body">
           <div class="res-card-type">Calculateur · 30 sec</div>
           <h3>Calculateur ROI Coaching</h3>
-          <p>Combien le programme Méthode Rentabilité 360 va vous rapporter ? Gain mensuel, ROI, délai de remboursement - chiffres personnalisés en 30 secondes.</p>
+          <p>Simulez l'impact possible de la Méthode Rentabilité 360 sur votre location : gain mensuel, retour sur investissement, délai de remboursement. Simulation indicative, non contractuelle.</p>
           <div class="res-card-meta"><strong>⚡ Instantané</strong><strong>📊 Personnalisé</strong></div>
           <span class="res-card-cta">Lancer le calcul</span>
         </div>
@@ -147,7 +151,7 @@ footer a:hover{color:var(--gold);text-decoration:none;}
         <div class="res-card-body">
           <div class="res-card-type">Outil web · 5 sec</div>
           <h3>Simulateur de revenus Paris</h3>
-          <p>Estimez en 5 secondes les revenus que votre bien peut générer en location courte durée à Paris. Données de marché 2025 actualisées par arrondissement.</p>
+          <p>Estimez en 5 secondes les revenus que votre bien peut générer en location courte durée à Paris, par arrondissement. Estimation indicative, non contractuelle.</p>
           <div class="res-card-meta"><strong>📍 Par arrondissement</strong><strong>⚡ Instantané</strong></div>
           <span class="res-card-cta">Lancer le simulateur</span>
         </div>
