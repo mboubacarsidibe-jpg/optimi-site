@@ -22,7 +22,6 @@
 # Blog landing now has its own index.html — Cloudflare serves it automatically
 
 # Pages villes retirées (OPTIMI n'y est pas présent) — 301 vers la page Paris / Saly
-/guide-airbnb-paris-2026.pdf             /guide-airbnb-paris-2026      302
 /conciergerie-airbnb-nice                /conciergerie-airbnb-paris    301
 /conciergerie-airbnb-nice.html           /conciergerie-airbnb-paris    301
 /conciergerie-airbnb-cannes              /conciergerie-airbnb-paris    301
