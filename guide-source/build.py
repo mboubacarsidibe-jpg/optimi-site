@@ -714,7 +714,7 @@ page("Passez à l'action", S4, f"""
 <div class="cta">
  <div class="cta-k">Estimation gratuite</div>
  <h2 class="cta-h">Que peut rapporter votre logement, dans le cadre légal qui s'applique à lui ?</h2>
- <p>Demandez une estimation ou un audit gratuit de votre bien : résultat immédiat en ligne + audit complet personnalisé sous 72{NB}h. Sans engagement et sans frais.</p>
+ <p>Demandez une estimation ou un audit gratuit de votre bien : résultat en ligne sous 24{NB}h + audit complet personnalisé sous 72{NB}h. Sans engagement et sans frais.</p>
 </div>
 <div class="cols2">
  <div><h3>Ce que comprend l'audit gratuit</h3>{ul(["Une estimation des revenus possibles selon le mode de location adapté à votre bien", "Une lecture de votre annonce actuelle, si elle existe", "Un point réglementaire : statut du logement, enregistrement, copropriété", "Des recommandations concrètes pour améliorer vos revenus", "Des premières pistes fiscales, à valider avec votre expert-comptable"])}</div>
