@@ -29,7 +29,7 @@ OPTIMI est spécialiste de la **stratégie hybride** : combiner la location cour
 
 ## Autres offres
 
-- [OPTIMI Yield](https://optimi-groupe.com/optimi-yield): revenue management à distance (annonce, tarification dynamique PriceLabs, distribution) ; le propriétaire garde ses clés et son ménage. Tarif : 2 % du chiffre d'affaires brut obtenu, sans minimum.
+- [OPTIMI Yield](https://optimi-groupe.com/optimi-yield): revenue management à distance (annonce, tarification dynamique PriceLabs, distribution) ; le propriétaire garde ses clés et son ménage. Tarif : 2 % du chiffre d'affaires brut, facturés chaque mois, sans minimum.
 - [OPTIMI Systems](https://optimi-groupe.com/optimi-systems): système de réservation directe à la marque du client (site, guest-app, automatisations). Sur devis, après un appel de cadrage.
 - [FAQ Coaching](https://optimi-groupe.com/faq-coaching)
 
